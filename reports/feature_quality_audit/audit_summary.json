@@ -1,0 +1,54 @@
+{
+  "feature_count": 21,
+  "features_used": [
+    "File_Delete_archived",
+    "File_created",
+    "File_creation_time_changed",
+    "Pipe_Created",
+    "Process_Create",
+    "Registry_value_set",
+    "process-related",
+    "file-related",
+    "network-related",
+    "driver-related",
+    "registry-related",
+    "suspicious_path",
+    "system_executable",
+    "path_length",
+    "directory_depth",
+    "process_vs_parent_freq_ratio",
+    "process_name_length",
+    "executable_depth_diff",
+    "parent_is_system_executable",
+    "extension_similarity",
+    "file_name_entropy"
+  ],
+  "target_columns_excluded": [
+    "target-class",
+    "target-class-name"
+  ],
+  "row_duplication": {
+    "imbalanced-5": {
+      "dataset": "imbalanced-5",
+      "total_rows": 333420,
+      "duplicate_full_rows": 292051,
+      "duplicate_full_rows_pct": 87.5925,
+      "duplicate_feature_rows": 295363,
+      "duplicate_feature_rows_pct": 88.5859,
+      "conflicting_label_rows_same_features": 40478
+    },
+    "imbalanced-10": {
+      "dataset": "imbalanced-10",
+      "total_rows": 350604,
+      "duplicate_full_rows": 303527,
+      "duplicate_full_rows_pct": 86.5726,
+      "duplicate_feature_rows": 311402,
+      "duplicate_feature_rows_pct": 88.8187,
+      "conflicting_label_rows_same_features": 57012
+    }
+  },
+  "any_inf_5pct": 0,
+  "any_inf_10pct": 0,
+  "any_negative_5pct": [],
+  "any_negative_10pct": []
+}

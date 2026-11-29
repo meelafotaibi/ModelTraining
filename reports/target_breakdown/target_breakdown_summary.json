@@ -1,0 +1,46 @@
+{
+  "imbalanced-5": {
+    "total_rows": 333420,
+    "target_class_counts": {
+      "0": 318204,
+      "1": 15216
+    },
+    "unique_target_class_name_count": 18
+  },
+  "imbalanced-10": {
+    "total_rows": 350604,
+    "target_class_counts": {
+      "0": 318204,
+      "1": 32400
+    },
+    "unique_target_class_name_count": 21
+  },
+  "comparison": {
+    "common_values_count": 9,
+    "only_in_5pct": [
+      "Akira-87b4020bcd3fad1f5711e6801ca269ef5852256eeaf350f4dde2dc46c576262d",
+      "Akira-8a2d54e3230a4e7656ca760b512a879e0cacbe912a519a1be6916449bd6b5628",
+      "Akira-9fd1338920e1e43932073399d021ef0cebfeb140100dd6f13b9143b37093131d",
+      "BlackBasta-3d8713641264c41cd6784c5569c1447299fba88633070e40e70bb3ae2b4c5a4e",
+      "CyberVolk-102276ae1f518745695fe8f291bf6e69856b91723244881561bb1a2338d54b12",
+      "CyberVolk-4331d2c1d7e3b285c951be6ab77984072044cb0085e71b448d6858c421826bc8",
+      "LockBit-b65b65c3ccf923af7be7db31b3919120e47849cc3e870afdac1bc555fc25b200",
+      "Medusa-26af2222204fca27c0fdabf9eefbfdb638a8a9322b297119f85cce3c708090f0",
+      "Meow-435a917a2ad1adbe35e97247d7c2dc0d50be12b2d1a311d5b2a7b28dd315fc33"
+    ],
+    "only_in_10pct": [
+      "Akira-4102ee321317c71841798078072a6c13b6a4890bbee7aa9c31f6ac7d0d4afaef",
+      "Akira-566ef5484da0a93c87dd0cb0a950a7cff4ab013175289cd5fccf9dd7ea430739",
+      "BlackBasta-882019d1024778e13841db975d5e60aaae1482fcf86ba669e819a68ce980d7d3",
+      "BlackBasta-9bbe6414ce22cb5e19f294004cb5cdbc883479d99629ddcdb5b70e9806306e42",
+      "CyberVolk-48630e76e438952a2030f1db408993e088839a801243b5d42e559afda4189f33",
+      "CyberVolk-e26db13a9660555448acb7591f382b480b0252d19e3ad6c6678ba5e1f03d6458",
+      "LockBit-315d043b99f988ce9d9f69d7225292eb44623a97c1a029933b62ede699fa9f13",
+      "Lynx-d5ca3e0e25d768769e4afda209aca1f563768dae79571a38e3070428f8adf031",
+      "Medusa-8e797fff8fae9afb216b81ae341aac9f05f419061075b0f6ce4c0c7a67f458a4",
+      "Medusa-b2493a580153291b69ca23190d00a00b1220cd0aadf469b3974fdaa726516649",
+      "Medusa-ba87d97a4c7dec4e2eef997190f5f875c8564395bf3c95bd95055f447c495387",
+      "Meow-222e2b91f5becea8c7c05883e4a58796a1f68628fbb0852b533fed08d8e9b853"
+    ]
+  }
+}

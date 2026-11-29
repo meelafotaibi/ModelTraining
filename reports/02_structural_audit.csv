@@ -1,0 +1,289 @@
+﻿archive_name,inner_file,column_index,column_name,dtype,role_hypothesis,total_rows,total_columns,non_null_count,missing_count,missing_pct,unique_non_null,is_constant,column_memory_kb,dataset_memory_mb,sample_values
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,0,@timestamp,str,hypothesis: timestamp,333420,71,333420,0,0.0,25228,False,18234.04,212.39,02:04.0 | 02:04.2 | 02:31.3
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,1,event.code,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,19,False,2604.97,212.39,13 | 11 | 7
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,2,event.type,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,10,False,2604.97,212.39,0.012278716 | 0.003372194 | 0.001696004
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,3,log.level,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,2,False,2604.97,212.39,0.014272474 | 0.001424794
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,4,event.category,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,6,False,2604.97,212.39,0.001814245 | -0.00588893 | -0.011220767
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,5,event.action,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,19,False,2604.97,212.39,0.001895565 | -0.002115642 | -0.002266863
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,6,rule.name,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,65,False,2604.97,212.39,0.0 | -0.002301895 | -0.006641395
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,7,user.domain,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,4,False,2604.97,212.39,0.003159695 | -0.006687641 | 0.0
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,8,user.name,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,7,False,2604.97,212.39,-0.009912523 | 0.003646551 | -4.01e-06
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,9,process.executable,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,376,False,2604.97,212.39,0.004039187 | -0.008847906 | -0.005772035
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,10,file.path,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,193613,False,2604.97,212.39,0.0 | -0.004690513 | -0.000629215
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,11,process.hash.md5,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,15904,False,2604.97,212.39,0.0 | -0.01163041 | -0.011846073
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,12,winlog.event_data.EventType,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,5,False,2604.97,212.39,-0.012675612 | 0.0 | 0.002408237
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,13,registry.path,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,9162,False,2604.97,212.39,-0.003959746 | 0.00094973 | 0.001796118
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,14,winlog.event_data.Description,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,375,False,2604.97,212.39,0.0 | 0.004592057 | -0.005326891
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,15,winlog.event_data.Signed,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,3,False,2604.97,212.39,0.0 | -0.030734309 | -0.008883913
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,16,winlog.event_data.SignatureStatus,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,3,False,2604.97,212.39,0.0 | -0.007844886 | -0.013414691
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,17,winlog.event_data.Signature,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,27,False,2604.97,212.39,0.0 | 0.00438956 | 0.010428692
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,18,winlog.event_data.Product,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,168,False,2604.97,212.39,0.0 | 0.001517663 | 0.011857157
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,19,file.pe.original_file_name,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,438,False,2604.97,212.39,0.0 | 0.004616277 | -0.00051424
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,20,file.pe.file_version,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,136,False,2604.97,212.39,0.0 | -0.014252463 | -0.01470792
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,21,winlog.event_data.Company,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,76,False,2604.97,212.39,0.0 | 0.010428692 | 0.009445481
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,22,winlog.event_data.Type,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,3,False,2604.97,212.39,0.0 | -0.000912561 | -0.008403064
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,23,winlog.event_data.TerminalSessionId,float64,hypothesis: identifier,333420,71,333420,0,0.0,2,False,2604.97,212.39,0.0 | 0.010249678
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,24,winlog.event_data.TargetUser,float64,hypothesis: label_or_target,333420,71,333420,0,0.0,10,False,2604.97,212.39,0.0 | -0.004459764 | -0.005555117
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,25,winlog.event_data.TargetProcessId,float64,hypothesis: label_or_target,333420,71,333420,0,0.0,1784,False,2604.97,212.39,0.0 | -0.014483642 | -0.009622912
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,26,winlog.event_data.TargetProcessGUID,float64,hypothesis: label_or_target,333420,71,333420,0,0.0,2477,False,2604.97,212.39,0.0 | -0.003948516 | -0.006956065
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,27,winlog.event_data.TargetImage,float64,hypothesis: label_or_target,333420,71,333420,0,0.0,226,False,2604.97,212.39,0.0 | -0.005587338 | -0.001960787
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,28,winlog.event_data.SourceUser,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,6,False,2604.97,212.39,0.0 | -0.004459764 | -0.005555117
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,29,process.thread.id,float64,hypothesis: identifier,333420,71,333420,0,0.0,985,False,2604.97,212.39,0.0 | -0.016014405 | 0.006627568
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,30,source.port,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,1053,False,2604.97,212.39,0.0 | 0.003605185 | -0.006192998
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,31,source.ip,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,10,False,2604.97,212.39,0.0 | -0.010745079 | -0.008776581
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,32,destination.port,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,86,False,2604.97,212.39,0.0 | 0.003605185 | -0.018485257
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,33,destination.ip,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,354,False,2604.97,212.39,0.0 | -0.008776581 | -0.010745079
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,34,winlog.event_data.CallTrace,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,655,False,2604.97,212.39,0.0 | -0.005373591 | -0.002049809
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,35,process.working_directory,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,104,False,2604.97,212.39,0.0 | -0.005874706 | 0.001124228
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,36,file.name,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,94704,False,2604.97,212.39,0.0 | -0.00526137 | 0.004616277
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,37,winlog.event_data.ParentUser,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,5,False,2604.97,212.39,0.0 | -0.004459764 | -0.005555117
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,38,process.parent.pid,float64,hypothesis: identifier,333420,71,333420,0,0.0,655,False,2604.97,212.39,0.0 | -0.003187821 | -0.002878598
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,39,process.parent.executable,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,155,False,2604.97,212.39,0.0 | -0.008847906 | -0.00534882
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,40,winlog.event_data.LogonId,float64,hypothesis: identifier,333420,71,333420,0,0.0,78,False,2604.97,212.39,0.0 | 0.006251075 | 0.011117552
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,41,winlog.event_data.IntegrityLevel,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,5,False,2604.97,212.39,0.0 | -4.01e-06 | 0.009912691
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,42,winlog.event_data.GrantedAccess,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,24,False,2604.97,212.39,0.0 | 0.003895696 | -0.011573098
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,43,sysmon.file.is_executable,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,3,False,2604.97,212.39,0.0 | -0.030734309 | -0.008883913
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,44,sysmon.dns.status,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,12,False,2604.97,212.39,0.0 | 0.000122058 | -0.001488905
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,45,dns.question.name,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,266,False,2604.97,212.39,0.0 | -0.015582393 | -0.005050557
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,46,network.transport,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,3,False,2604.97,212.39,0.0 | 0.003706817 | 0.018253327
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,47,network.direction,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,3,False,2604.97,212.39,0.0 | -0.004705025 | -0.015052304
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,48,File_Delete_archived,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,2,False,2604.97,212.39,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,49,File_created,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,2,False,2604.97,212.39,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,50,File_creation_time_changed,int64,hypothesis: timestamp,333420,71,333420,0,0.0,2,False,2604.97,212.39,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,51,Pipe_Created,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,2,False,2604.97,212.39,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,52,Process_Create,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,2,False,2604.97,212.39,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,53,Registry_value_set,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,2,False,2604.97,212.39,1 | 0
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,54,process-related,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,2,False,2604.97,212.39,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,55,file-related,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,2,False,2604.97,212.39,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,56,network-related,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,2,False,2604.97,212.39,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,57,driver-related,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,2,False,2604.97,212.39,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,58,registry-related,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,2,False,2604.97,212.39,1 | 0
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,59,suspicious_path,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,2,False,2604.97,212.39,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,60,system_executable,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,2,False,2604.97,212.39,1 | 0
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,61,path_length,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,98,False,2604.97,212.39,60 | 31 | 37
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,62,directory_depth,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,12,False,2604.97,212.39,5 | 3 | 4
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,63,process_vs_parent_freq_ratio,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,409,False,2604.97,212.39,0.008617556 | 0.09488096 | 0.795774648
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,64,process_name_length,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,42,False,2604.97,212.39,10 | 11 | 12
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,65,executable_depth_diff,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,13,False,2604.97,212.39,5 | 3 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,66,parent_is_system_executable,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,2,False,2604.97,212.39,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,67,extension_similarity,int64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,2,False,2604.97,212.39,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,68,file_name_entropy,float64,hypothesis: feature_or_attribute,333420,71,333420,0,0.0,9671,False,2604.97,212.39,0.0 | 4.051821771 | 3.084962501
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,69,target-class,int64,hypothesis: label_or_target,333420,71,333420,0,0.0,2,False,2604.97,212.39,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-all.csv,70,target-class-name,str,hypothesis: label_or_target,333420,71,333420,0,0.0,18,False,19515.75,212.39,goodware | Medusa-26af2222204fca27c0fdabf9eefbfdb638a8a9322b297119f85cc | Akira-87b4020bcd3fad1f5711e6801ca269ef5852256eeaf350f4dde2dc
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,0,File_Delete_archived,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,2,False,2604.97,75.02,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,1,File_created,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,2,False,2604.97,75.02,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,2,File_creation_time_changed,int64,hypothesis: timestamp,333420,23,333420,0,0.0,2,False,2604.97,75.02,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,3,Pipe_Created,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,2,False,2604.97,75.02,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,4,Process_Create,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,2,False,2604.97,75.02,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,5,Registry_value_set,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,2,False,2604.97,75.02,1 | 0
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,6,process-related,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,2,False,2604.97,75.02,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,7,file-related,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,2,False,2604.97,75.02,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,8,network-related,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,2,False,2604.97,75.02,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,9,driver-related,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,2,False,2604.97,75.02,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,10,registry-related,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,2,False,2604.97,75.02,1 | 0
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,11,suspicious_path,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,2,False,2604.97,75.02,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,12,system_executable,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,2,False,2604.97,75.02,1 | 0
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,13,path_length,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,98,False,2604.97,75.02,60 | 31 | 37
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,14,directory_depth,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,12,False,2604.97,75.02,5 | 3 | 4
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,15,process_vs_parent_freq_ratio,float64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,409,False,2604.97,75.02,0.008617556188283759 | 0.09488095959289998 | 0.795774647887324
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,16,process_name_length,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,42,False,2604.97,75.02,10 | 11 | 12
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,17,executable_depth_diff,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,13,False,2604.97,75.02,5 | 3 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,18,parent_is_system_executable,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,2,False,2604.97,75.02,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,19,extension_similarity,int64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,2,False,2604.97,75.02,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,20,file_name_entropy,float64,hypothesis: feature_or_attribute,333420,23,333420,0,0.0,13376,False,2604.97,75.02,0.0 | 4.051821770808045 | 3.084962500721156
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,21,target-class,int64,hypothesis: label_or_target,333420,23,333420,0,0.0,2,False,2604.97,75.02,0 | 1
+dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,22,target-class-name,str,hypothesis: label_or_target,333420,23,333420,0,0.0,18,False,19515.75,75.02,goodware | Medusa-26af2222204fca27c0fdabf9eefbfdb638a8a9322b297119f85cc | Akira-87b4020bcd3fad1f5711e6801ca269ef5852256eeaf350f4dde2dc
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,0,@timestamp,str,hypothesis: timestamp,333420,50,333420,0,0.0,25228,False,18234.04,158.97,02:04.0 | 02:04.2 | 02:31.3
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,1,event.code,int64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,19,False,2604.97,158.97,13 | 11 | 7
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,2,event.type,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,10,False,2604.97,158.97,0.012278716 | 0.003372194 | 0.001696004
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,3,log.level,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,2,False,2604.97,158.97,0.014272474 | 0.001424794
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,4,event.category,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,6,False,2604.97,158.97,0.001814245 | -0.00588893 | -0.011220767
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,5,event.action,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,19,False,2604.97,158.97,0.001895565 | -0.002115642 | -0.002266863
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,6,rule.name,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,65,False,2604.97,158.97,0.0 | -0.002301895 | -0.006641395
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,7,user.domain,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,4,False,2604.97,158.97,0.003159695 | -0.006687641 | 0.0
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,8,user.name,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,7,False,2604.97,158.97,-0.009912523 | 0.003646551 | -4.01e-06
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,9,process.executable,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,376,False,2604.97,158.97,0.004039187 | -0.008847906 | -0.005772035
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,10,file.path,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,193613,False,2604.97,158.97,0.0 | -0.004690513 | -0.000629215
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,11,process.hash.md5,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,15904,False,2604.97,158.97,0.0 | -0.01163041 | -0.011846073
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,12,winlog.event_data.EventType,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,5,False,2604.97,158.97,-0.012675612 | 0.0 | 0.002408237
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,13,registry.path,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,9162,False,2604.97,158.97,-0.003959746 | 0.00094973 | 0.001796118
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,14,winlog.event_data.Description,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,375,False,2604.97,158.97,0.0 | 0.004592057 | -0.005326891
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,15,winlog.event_data.Signed,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,3,False,2604.97,158.97,0.0 | -0.030734309 | -0.008883913
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,16,winlog.event_data.SignatureStatus,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,3,False,2604.97,158.97,0.0 | -0.007844886 | -0.013414691
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,17,winlog.event_data.Signature,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,27,False,2604.97,158.97,0.0 | 0.00438956 | 0.010428692
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,18,winlog.event_data.Product,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,168,False,2604.97,158.97,0.0 | 0.001517663 | 0.011857157
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,19,file.pe.original_file_name,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,438,False,2604.97,158.97,0.0 | 0.004616277 | -0.00051424
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,20,file.pe.file_version,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,136,False,2604.97,158.97,0.0 | -0.014252463 | -0.01470792
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,21,winlog.event_data.Company,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,76,False,2604.97,158.97,0.0 | 0.010428692 | 0.009445481
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,22,winlog.event_data.Type,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,3,False,2604.97,158.97,0.0 | -0.000912561 | -0.008403064
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,23,winlog.event_data.TerminalSessionId,float64,hypothesis: identifier,333420,50,333420,0,0.0,2,False,2604.97,158.97,0.0 | 0.010249678
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,24,winlog.event_data.TargetUser,float64,hypothesis: label_or_target,333420,50,333420,0,0.0,10,False,2604.97,158.97,0.0 | -0.004459764 | -0.005555117
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,25,winlog.event_data.TargetProcessId,float64,hypothesis: label_or_target,333420,50,333420,0,0.0,1784,False,2604.97,158.97,0.0 | -0.014483642 | -0.009622912
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,26,winlog.event_data.TargetProcessGUID,float64,hypothesis: label_or_target,333420,50,333420,0,0.0,2477,False,2604.97,158.97,0.0 | -0.003948516 | -0.006956065
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,27,winlog.event_data.TargetImage,float64,hypothesis: label_or_target,333420,50,333420,0,0.0,226,False,2604.97,158.97,0.0 | -0.005587338 | -0.001960787
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,28,winlog.event_data.SourceUser,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,6,False,2604.97,158.97,0.0 | -0.004459764 | -0.005555117
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,29,process.thread.id,float64,hypothesis: identifier,333420,50,333420,0,0.0,985,False,2604.97,158.97,0.0 | -0.016014405 | 0.006627568
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,30,source.port,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,1053,False,2604.97,158.97,0.0 | 0.003605185 | -0.006192998
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,31,source.ip,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,10,False,2604.97,158.97,0.0 | -0.010745079 | -0.008776581
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,32,destination.port,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,86,False,2604.97,158.97,0.0 | 0.003605185 | -0.018485257
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,33,destination.ip,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,354,False,2604.97,158.97,0.0 | -0.008776581 | -0.010745079
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,34,winlog.event_data.CallTrace,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,655,False,2604.97,158.97,0.0 | -0.005373591 | -0.002049809
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,35,process.working_directory,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,104,False,2604.97,158.97,0.0 | -0.005874706 | 0.001124228
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,36,file.name,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,94704,False,2604.97,158.97,0.0 | -0.00526137 | 0.004616277
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,37,winlog.event_data.ParentUser,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,5,False,2604.97,158.97,0.0 | -0.004459764 | -0.005555117
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,38,process.parent.pid,float64,hypothesis: identifier,333420,50,333420,0,0.0,655,False,2604.97,158.97,0.0 | -0.003187821 | -0.002878598
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,39,process.parent.executable,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,155,False,2604.97,158.97,0.0 | -0.008847906 | -0.00534882
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,40,winlog.event_data.LogonId,float64,hypothesis: identifier,333420,50,333420,0,0.0,78,False,2604.97,158.97,0.0 | 0.006251075 | 0.011117552
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,41,winlog.event_data.IntegrityLevel,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,5,False,2604.97,158.97,0.0 | -4.01e-06 | 0.009912691
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,42,winlog.event_data.GrantedAccess,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,24,False,2604.97,158.97,0.0 | 0.003895696 | -0.011573098
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,43,sysmon.file.is_executable,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,3,False,2604.97,158.97,0.0 | -0.030734309 | -0.008883913
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,44,sysmon.dns.status,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,12,False,2604.97,158.97,0.0 | 0.000122058 | -0.001488905
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,45,dns.question.name,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,266,False,2604.97,158.97,0.0 | -0.015582393 | -0.005050557
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,46,network.transport,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,3,False,2604.97,158.97,0.0 | 0.003706817 | 0.018253327
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,47,network.direction,float64,hypothesis: feature_or_attribute,333420,50,333420,0,0.0,3,False,2604.97,158.97,0.0 | -0.004705025 | -0.015052304
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,48,target-class-name,str,hypothesis: label_or_target,333420,50,333420,0,0.0,18,False,19515.75,158.97,goodware | Medusa-26af2222204fca27c0fdabf9eefbfdb638a8a9322b297119f85cc | Akira-87b4020bcd3fad1f5711e6801ca269ef5852256eeaf350f4dde2dc
+dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,49,target-class,int64,hypothesis: label_or_target,333420,50,333420,0,0.0,2,False,2604.97,158.97,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,0,@timestamp,str,hypothesis: timestamp,350604,71,350604,0,0.0,26438,False,19173.79,224.32,02:04.0 | 02:04.2 | 02:31.3
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,1,event.code,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,19,False,2739.22,224.32,13 | 11 | 7
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,2,event.type,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,10,False,2739.22,224.32,0.012278716 | 0.003372194 | 0.001696004
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,3,log.level,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,2,False,2739.22,224.32,0.014272474 | 0.001424794
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,4,event.category,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,6,False,2739.22,224.32,0.001814245 | -0.00588893 | -0.011220767
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,5,event.action,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,19,False,2739.22,224.32,0.001895565 | -0.002115642 | -0.002266863
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,6,rule.name,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,66,False,2739.22,224.32,0.0 | -0.002301895 | -0.006641395
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,7,user.domain,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,4,False,2739.22,224.32,0.003159695 | -0.006687641 | 0.0
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,8,user.name,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,7,False,2739.22,224.32,-0.009912523 | 0.003646551 | -4.01e-06
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,9,process.executable,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,390,False,2739.22,224.32,0.004039187 | -0.008847906 | -0.005772035
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,10,file.path,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,203837,False,2739.22,224.32,0.0 | -0.004690513 | -0.000629215
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,11,process.hash.md5,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,16167,False,2739.22,224.32,0.0 | -0.01163041 | -0.011846073
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,12,winlog.event_data.EventType,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,5,False,2739.22,224.32,-0.012675612 | 0.0 | 0.002408237
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,13,registry.path,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,9391,False,2739.22,224.32,-0.003959746 | 0.00094973 | 0.001796118
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,14,winlog.event_data.Description,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,376,False,2739.22,224.32,0.0 | 0.004592057 | -0.005326891
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,15,winlog.event_data.Signed,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,3,False,2739.22,224.32,0.0 | -0.030734309 | -0.008883913
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,16,winlog.event_data.SignatureStatus,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,3,False,2739.22,224.32,0.0 | -0.007844886 | -0.013414691
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,17,winlog.event_data.Signature,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,27,False,2739.22,224.32,0.0 | 0.00438956 | 0.010428692
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,18,winlog.event_data.Product,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,169,False,2739.22,224.32,0.0 | 0.001517663 | 0.011857157
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,19,file.pe.original_file_name,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,438,False,2739.22,224.32,0.0 | 0.004616277 | -0.00051424
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,20,file.pe.file_version,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,136,False,2739.22,224.32,0.0 | -0.014252463 | -0.01470792
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,21,winlog.event_data.Company,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,77,False,2739.22,224.32,0.0 | 0.010428692 | 0.009445481
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,22,winlog.event_data.Type,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,3,False,2739.22,224.32,0.0 | -0.000912561 | -0.008403064
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,23,winlog.event_data.TerminalSessionId,float64,hypothesis: identifier,350604,71,350604,0,0.0,2,False,2739.22,224.32,0.0 | 0.010249678
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,24,winlog.event_data.TargetUser,float64,hypothesis: label_or_target,350604,71,350604,0,0.0,10,False,2739.22,224.32,0.0 | -0.004459764 | -0.005555117
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,25,winlog.event_data.TargetProcessId,float64,hypothesis: label_or_target,350604,71,350604,0,0.0,1765,False,2739.22,224.32,0.0 | -0.014483642 | -0.009622912
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,26,winlog.event_data.TargetProcessGUID,float64,hypothesis: label_or_target,350604,71,350604,0,0.0,2426,False,2739.22,224.32,0.0 | -0.003948516 | -0.006956065
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,27,winlog.event_data.TargetImage,float64,hypothesis: label_or_target,350604,71,350604,0,0.0,232,False,2739.22,224.32,0.0 | -0.005587338 | -0.001960787
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,28,winlog.event_data.SourceUser,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,6,False,2739.22,224.32,0.0 | -0.004459764 | -0.005555117
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,29,process.thread.id,float64,hypothesis: identifier,350604,71,350604,0,0.0,1004,False,2739.22,224.32,0.0 | -0.016014405 | 0.006627568
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,30,source.port,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,1062,False,2739.22,224.32,0.0 | 0.003605185 | -0.006192998
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,31,source.ip,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,10,False,2739.22,224.32,0.0 | -0.010745079 | -0.008776581
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,32,destination.port,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,86,False,2739.22,224.32,0.0 | 0.003605185 | -0.018485257
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,33,destination.ip,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,358,False,2739.22,224.32,0.0 | -0.008776581 | -0.010745079
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,34,winlog.event_data.CallTrace,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,672,False,2739.22,224.32,0.0 | -0.005373591 | -0.002049809
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,35,process.working_directory,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,109,False,2739.22,224.32,0.0 | -0.005874706 | 0.001124228
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,36,file.name,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,97848,False,2739.22,224.32,0.0 | -0.00526137 | 0.004616277
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,37,winlog.event_data.ParentUser,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,5,False,2739.22,224.32,0.0 | -0.004459764 | -0.005555117
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,38,process.parent.pid,float64,hypothesis: identifier,350604,71,350604,0,0.0,1049,False,2739.22,224.32,0.0 | -0.003187821 | -0.002878598
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,39,process.parent.executable,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,161,False,2739.22,224.32,0.0 | -0.008847906 | -0.00534882
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,40,winlog.event_data.LogonId,float64,hypothesis: identifier,350604,71,350604,0,0.0,85,False,2739.22,224.32,0.0 | 0.006251075 | 0.011117552
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,41,winlog.event_data.IntegrityLevel,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,5,False,2739.22,224.32,0.0 | -4.01e-06 | 0.009912691
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,42,winlog.event_data.GrantedAccess,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,25,False,2739.22,224.32,0.0 | 0.003895696 | -0.008936007
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,43,sysmon.file.is_executable,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,3,False,2739.22,224.32,0.0 | -0.030734309 | -0.008883913
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,44,sysmon.dns.status,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,12,False,2739.22,224.32,0.0 | 0.000122058 | -0.001488905
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,45,dns.question.name,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,271,False,2739.22,224.32,0.0 | -0.015582393 | 0.00641308
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,46,network.transport,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,3,False,2739.22,224.32,0.0 | 0.003706817 | 0.018253327
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,47,network.direction,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,3,False,2739.22,224.32,0.0 | -0.004705025 | -0.015052304
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,48,File_Delete_archived,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,2,False,2739.22,224.32,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,49,File_created,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,2,False,2739.22,224.32,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,50,File_creation_time_changed,int64,hypothesis: timestamp,350604,71,350604,0,0.0,2,False,2739.22,224.32,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,51,Pipe_Created,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,2,False,2739.22,224.32,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,52,Process_Create,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,2,False,2739.22,224.32,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,53,Registry_value_set,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,2,False,2739.22,224.32,1 | 0
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,54,process-related,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,2,False,2739.22,224.32,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,55,file-related,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,2,False,2739.22,224.32,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,56,network-related,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,2,False,2739.22,224.32,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,57,driver-related,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,2,False,2739.22,224.32,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,58,registry-related,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,2,False,2739.22,224.32,1 | 0
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,59,suspicious_path,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,2,False,2739.22,224.32,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,60,system_executable,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,2,False,2739.22,224.32,1 | 0
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,61,path_length,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,99,False,2739.22,224.32,60 | 31 | 37
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,62,directory_depth,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,12,False,2739.22,224.32,5 | 3 | 4
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,63,process_vs_parent_freq_ratio,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,415,False,2739.22,224.32,0.008604847 | 0.125102576 | 0.749506903
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,64,process_name_length,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,42,False,2739.22,224.32,10 | 11 | 12
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,65,executable_depth_diff,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,13,False,2739.22,224.32,5 | 3 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,66,parent_is_system_executable,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,2,False,2739.22,224.32,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,67,extension_similarity,int64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,2,False,2739.22,224.32,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,68,file_name_entropy,float64,hypothesis: feature_or_attribute,350604,71,350604,0,0.0,10304,False,2739.22,224.32,0.0 | 4.051821771 | 3.084962501
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,69,target-class-name,str,hypothesis: label_or_target,350604,71,350604,0,0.0,21,False,21529.41,224.32,goodware | BlackBasta-7883f01096db9bcf090c2317749b6873036c27ba92451b212 | CyberVolk-48630e76e438952a2030f1db408993e088839a801243b5d42e
+dataset-imbalanced-10.zip,dataset-imbalanced-10-all.csv,70,target-class,int64,hypothesis: label_or_target,350604,71,350604,0,0.0,2,False,2739.22,224.32,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,0,File_Delete_archived,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,2,False,2739.22,79.87,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,1,File_created,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,2,False,2739.22,79.87,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,2,File_creation_time_changed,int64,hypothesis: timestamp,350604,23,350604,0,0.0,2,False,2739.22,79.87,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,3,Pipe_Created,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,2,False,2739.22,79.87,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,4,Process_Create,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,2,False,2739.22,79.87,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,5,Registry_value_set,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,2,False,2739.22,79.87,1 | 0
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,6,process-related,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,2,False,2739.22,79.87,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,7,file-related,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,2,False,2739.22,79.87,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,8,network-related,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,2,False,2739.22,79.87,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,9,driver-related,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,2,False,2739.22,79.87,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,10,registry-related,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,2,False,2739.22,79.87,1 | 0
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,11,suspicious_path,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,2,False,2739.22,79.87,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,12,system_executable,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,2,False,2739.22,79.87,1 | 0
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,13,path_length,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,99,False,2739.22,79.87,60 | 31 | 37
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,14,directory_depth,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,12,False,2739.22,79.87,5 | 3 | 4
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,15,process_vs_parent_freq_ratio,float64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,415,False,2739.22,79.87,0.008604847378093179 | 0.12510257625316398 | 0.7495069033530573
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,16,process_name_length,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,42,False,2739.22,79.87,10 | 11 | 12
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,17,executable_depth_diff,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,13,False,2739.22,79.87,5 | 3 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,18,parent_is_system_executable,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,2,False,2739.22,79.87,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,19,extension_similarity,int64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,2,False,2739.22,79.87,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,20,file_name_entropy,float64,hypothesis: feature_or_attribute,350604,23,350604,0,0.0,14097,False,2739.22,79.87,0.0 | 4.051821770808045 | 3.084962500721156
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,21,target-class,int64,hypothesis: label_or_target,350604,23,350604,0,0.0,2,False,2739.22,79.87,0 | 1
+dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,22,target-class-name,str,hypothesis: label_or_target,350604,23,350604,0,0.0,21,False,21529.41,79.87,goodware | BlackBasta-7883f01096db9bcf090c2317749b6873036c27ba92451b212 | CyberVolk-48630e76e438952a2030f1db408993e088839a801243b5d42e
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,0,@timestamp,str,hypothesis: timestamp,350604,50,350604,0,0.0,26438,False,19173.79,168.14,02:04.0 | 02:04.2 | 02:31.3
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,1,event.code,int64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,19,False,2739.22,168.14,13 | 11 | 7
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,2,event.type,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,10,False,2739.22,168.14,0.012278716 | 0.003372194 | 0.001696004
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,3,log.level,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,2,False,2739.22,168.14,0.014272474 | 0.001424794
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,4,event.category,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,6,False,2739.22,168.14,0.001814245 | -0.00588893 | -0.011220767
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,5,event.action,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,19,False,2739.22,168.14,0.001895565 | -0.002115642 | -0.002266863
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,6,rule.name,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,66,False,2739.22,168.14,0.0 | -0.002301895 | -0.006641395
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,7,user.domain,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,4,False,2739.22,168.14,0.003159695 | -0.006687641 | 0.0
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,8,user.name,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,7,False,2739.22,168.14,-0.009912523 | 0.003646551 | -4.01e-06
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,9,process.executable,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,390,False,2739.22,168.14,0.004039187 | -0.008847906 | -0.005772035
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,10,file.path,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,203837,False,2739.22,168.14,0.0 | -0.004690513 | -0.000629215
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,11,process.hash.md5,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,16167,False,2739.22,168.14,0.0 | -0.01163041 | -0.011846073
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,12,winlog.event_data.EventType,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,5,False,2739.22,168.14,-0.012675612 | 0.0 | 0.002408237
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,13,registry.path,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,9391,False,2739.22,168.14,-0.003959746 | 0.00094973 | 0.001796118
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,14,winlog.event_data.Description,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,376,False,2739.22,168.14,0.0 | 0.004592057 | -0.005326891
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,15,winlog.event_data.Signed,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,3,False,2739.22,168.14,0.0 | -0.030734309 | -0.008883913
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,16,winlog.event_data.SignatureStatus,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,3,False,2739.22,168.14,0.0 | -0.007844886 | -0.013414691
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,17,winlog.event_data.Signature,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,27,False,2739.22,168.14,0.0 | 0.00438956 | 0.010428692
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,18,winlog.event_data.Product,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,169,False,2739.22,168.14,0.0 | 0.001517663 | 0.011857157
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,19,file.pe.original_file_name,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,438,False,2739.22,168.14,0.0 | 0.004616277 | -0.00051424
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,20,file.pe.file_version,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,136,False,2739.22,168.14,0.0 | -0.014252463 | -0.01470792
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,21,winlog.event_data.Company,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,77,False,2739.22,168.14,0.0 | 0.010428692 | 0.009445481
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,22,winlog.event_data.Type,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,3,False,2739.22,168.14,0.0 | -0.000912561 | -0.008403064
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,23,winlog.event_data.TerminalSessionId,float64,hypothesis: identifier,350604,50,350604,0,0.0,2,False,2739.22,168.14,0.0 | 0.010249678
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,24,winlog.event_data.TargetUser,float64,hypothesis: label_or_target,350604,50,350604,0,0.0,10,False,2739.22,168.14,0.0 | -0.004459764 | -0.005555117
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,25,winlog.event_data.TargetProcessId,float64,hypothesis: label_or_target,350604,50,350604,0,0.0,1765,False,2739.22,168.14,0.0 | -0.014483642 | -0.009622912
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,26,winlog.event_data.TargetProcessGUID,float64,hypothesis: label_or_target,350604,50,350604,0,0.0,2426,False,2739.22,168.14,0.0 | -0.003948516 | -0.006956065
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,27,winlog.event_data.TargetImage,float64,hypothesis: label_or_target,350604,50,350604,0,0.0,232,False,2739.22,168.14,0.0 | -0.005587338 | -0.001960787
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,28,winlog.event_data.SourceUser,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,6,False,2739.22,168.14,0.0 | -0.004459764 | -0.005555117
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,29,process.thread.id,float64,hypothesis: identifier,350604,50,350604,0,0.0,1004,False,2739.22,168.14,0.0 | -0.016014405 | 0.006627568
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,30,source.port,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,1062,False,2739.22,168.14,0.0 | 0.003605185 | -0.006192998
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,31,source.ip,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,10,False,2739.22,168.14,0.0 | -0.010745079 | -0.008776581
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,32,destination.port,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,86,False,2739.22,168.14,0.0 | 0.003605185 | -0.018485257
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,33,destination.ip,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,358,False,2739.22,168.14,0.0 | -0.008776581 | -0.010745079
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,34,winlog.event_data.CallTrace,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,672,False,2739.22,168.14,0.0 | -0.005373591 | -0.002049809
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,35,process.working_directory,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,109,False,2739.22,168.14,0.0 | -0.005874706 | 0.001124228
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,36,file.name,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,97848,False,2739.22,168.14,0.0 | -0.00526137 | 0.004616277
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,37,winlog.event_data.ParentUser,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,5,False,2739.22,168.14,0.0 | -0.004459764 | -0.005555117
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,38,process.parent.pid,float64,hypothesis: identifier,350604,50,350604,0,0.0,1049,False,2739.22,168.14,0.0 | -0.003187821 | -0.002878598
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,39,process.parent.executable,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,161,False,2739.22,168.14,0.0 | -0.008847906 | -0.00534882
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,40,winlog.event_data.LogonId,float64,hypothesis: identifier,350604,50,350604,0,0.0,85,False,2739.22,168.14,0.0 | 0.006251075 | 0.011117552
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,41,winlog.event_data.IntegrityLevel,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,5,False,2739.22,168.14,0.0 | -4.01e-06 | 0.009912691
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,42,winlog.event_data.GrantedAccess,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,25,False,2739.22,168.14,0.0 | 0.003895696 | -0.008936007
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,43,sysmon.file.is_executable,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,3,False,2739.22,168.14,0.0 | -0.030734309 | -0.008883913
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,44,sysmon.dns.status,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,12,False,2739.22,168.14,0.0 | 0.000122058 | -0.001488905
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,45,dns.question.name,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,271,False,2739.22,168.14,0.0 | -0.015582393 | 0.00641308
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,46,network.transport,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,3,False,2739.22,168.14,0.0 | 0.003706817 | 0.018253327
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,47,network.direction,float64,hypothesis: feature_or_attribute,350604,50,350604,0,0.0,3,False,2739.22,168.14,0.0 | -0.004705025 | -0.015052304
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,48,target-class-name,str,hypothesis: label_or_target,350604,50,350604,0,0.0,21,False,21529.41,168.14,goodware | BlackBasta-7883f01096db9bcf090c2317749b6873036c27ba92451b212 | CyberVolk-48630e76e438952a2030f1db408993e088839a801243b5d42e
+dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,49,target-class,int64,hypothesis: label_or_target,350604,50,350604,0,0.0,2,False,2739.22,168.14,0 | 1

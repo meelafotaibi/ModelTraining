@@ -1,0 +1,13 @@
+dataset,track,split,total_rows,goodware_rows,ransomware_rows,ransomware_samples,ransomware_families
+imbalanced-5,Track-A,train,222742,222742,0,0,0
+imbalanced-5,Track-A,validation,47731,47731,0,0,0
+imbalanced-5,Track-A,test,62947,47731,15216,17,7
+imbalanced-5,Track-B,train,222742,222742,0,0,0
+imbalanced-5,Track-B,validation,47731,47731,0,0,0
+imbalanced-5,Track-B,test,62947,47731,15216,17,7
+imbalanced-10,Track-A,train,222742,222742,0,0,0
+imbalanced-10,Track-A,validation,47731,47731,0,0,0
+imbalanced-10,Track-A,test,80131,47731,32400,20,7
+imbalanced-10,Track-B,train,222742,222742,0,0,0
+imbalanced-10,Track-B,validation,47731,47731,0,0,0
+imbalanced-10,Track-B,test,80131,47731,32400,20,7

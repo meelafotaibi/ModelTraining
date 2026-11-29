@@ -1,0 +1,101 @@
+{
+  "dataset": "imbalanced-10",
+  "track": "track_b_21_features",
+  "feature_count": 21,
+  "features": [
+    "File_Delete_archived",
+    "File_created",
+    "File_creation_time_changed",
+    "Pipe_Created",
+    "Process_Create",
+    "Registry_value_set",
+    "process-related",
+    "file-related",
+    "network-related",
+    "driver-related",
+    "registry-related",
+    "suspicious_path",
+    "system_executable",
+    "path_length",
+    "directory_depth",
+    "process_vs_parent_freq_ratio",
+    "process_name_length",
+    "executable_depth_diff",
+    "parent_is_system_executable",
+    "extension_similarity",
+    "file_name_entropy"
+  ],
+  "excluded_ratio_feature": false,
+  "split_sizes": {
+    "train_goodware": 222742,
+    "val_goodware": 47731,
+    "test_goodware": 47731,
+    "test_ransomware": 32400,
+    "test_total": 80131,
+    "unique_ransomware_samples_in_test": 20,
+    "unique_ransomware_families_in_test": 7
+  },
+  "model_params": {
+    "n_estimators": 200,
+    "contamination": "auto",
+    "random_state": 42
+  },
+  "primary_threshold_target_fpr": 0.01,
+  "primary_threshold_value": 0.22314159982485826,
+  "evaluations_by_val_fpr_threshold": {
+    "fpr_0_01": {
+      "threshold": 0.22314159982485826,
+      "accuracy": 0.596523,
+      "precision": 1.0,
+      "recall_detection_rate": 0.00213,
+      "f1_score": 0.00425,
+      "false_positive_rate": 0.0,
+      "roc_auc": 0.638238,
+      "pr_auc": 0.523513,
+      "confusion_matrix": {
+        "tn": 47731,
+        "fp": 0,
+        "fn": 32331,
+        "tp": 69
+      },
+      "val_goodware_target_fpr": 0.01,
+      "val_goodware_actual_fpr": 0.011272
+    },
+    "fpr_0_005": {
+      "threshold": 0.22314159982485826,
+      "accuracy": 0.596523,
+      "precision": 1.0,
+      "recall_detection_rate": 0.00213,
+      "f1_score": 0.00425,
+      "false_positive_rate": 0.0,
+      "roc_auc": 0.638238,
+      "pr_auc": 0.523513,
+      "confusion_matrix": {
+        "tn": 47731,
+        "fp": 0,
+        "fn": 32331,
+        "tp": 69
+      },
+      "val_goodware_target_fpr": 0.005,
+      "val_goodware_actual_fpr": 0.011272
+    },
+    "fpr_0_05": {
+      "threshold": 0.13652111908922382,
+      "accuracy": 0.601465,
+      "precision": 0.524287,
+      "recall_detection_rate": 0.154907,
+      "f1_score": 0.239154,
+      "false_positive_rate": 0.09541,
+      "roc_auc": 0.638238,
+      "pr_auc": 0.523513,
+      "confusion_matrix": {
+        "tn": 43177,
+        "fp": 4554,
+        "fn": 27381,
+        "tp": 5019
+      },
+      "val_goodware_target_fpr": 0.05,
+      "val_goodware_actual_fpr": 0.063565
+    }
+  }
+}

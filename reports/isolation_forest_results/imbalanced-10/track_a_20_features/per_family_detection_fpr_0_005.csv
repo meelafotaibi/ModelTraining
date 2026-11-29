@@ -1,0 +1,8 @@
+family,sample_count,total_rows,detected_rows,detection_rate,mean_anomaly_score,median_anomaly_score
+BlackBasta,4,6968,42,0.006028,0.021893,-0.014272
+Akira,3,6607,121,0.018314,0.010263,-0.026265
+Meow,1,4474,24,0.005364,-0.010247,-0.020904
+Medusa,3,3928,20,0.005092,0.076376,0.063428
+LockBit,4,3810,15,0.003937,0.022795,-0.013462
+CyberVolk,2,3490,0,0.0,0.093536,0.098425
+Lynx,3,3123,36,0.011527,0.024866,-0.015017

@@ -1,0 +1,6 @@
+2026-11-29 19:25:22,101 | INFO | === Phase 1: Dataset Inventory Started ===
+2026-11-29 19:25:22,101 | INFO | Project root: C:\Users\meela\Desktop\csp
+2026-11-29 19:25:22,161 | INFO | Extracting 19 missing or incomplete item(s) to 'C:\Users\meela\Desktop\csp\data\extracted'...
+2026-11-29 19:25:22,421 | INFO | Outer archive extraction completed.
+2026-11-29 19:25:22,503 | INFO | Saved inventory report to: C:\Users\meela\Desktop\csp\reports\01_dataset_inventory.csv
+2026-11-29 19:25:22,503 | INFO | Total entries recorded: 19

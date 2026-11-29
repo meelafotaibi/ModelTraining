@@ -1,0 +1,440 @@
+{
+  "questions_answered": [
+    "1. How many feature combinations are actually repeated?",
+    "2. How many repeated feature combinations have conflicting target-class labels?",
+    "3. How do rare features (e.g., driver-related, network-related) behave in Ransomware vs. Benign?",
+    "4. What are the extreme values in process_vs_parent_freq_ratio and their rates per class?"
+  ],
+  "duplicate_and_conflict_investigation": {
+    "imbalanced-5": {
+      "dataset": "imbalanced-5",
+      "total_rows": 333420,
+      "unique_feature_combinations": 38057,
+      "repeated_feature_combinations_count_gt_1": 18203,
+      "rows_in_repeated_feature_combinations": 313566,
+      "max_rows_in_single_feature_combination": 6905,
+      "conflicting_feature_combinations_count": 1008,
+      "conflicting_rows_total": 40478,
+      "conflicting_rows_pct_of_dataset": 12.1402,
+      "conflicting_benign_rows": 32667,
+      "conflicting_benign_pct_within_benign": 10.2661,
+      "conflicting_ransomware_rows": 7811,
+      "conflicting_ransomware_pct_within_ransomware": 51.3341
+    },
+    "imbalanced-10": {
+      "dataset": "imbalanced-10",
+      "total_rows": 350604,
+      "unique_feature_combinations": 39202,
+      "repeated_feature_combinations_count_gt_1": 19710,
+      "rows_in_repeated_feature_combinations": 331112,
+      "max_rows_in_single_feature_combination": 6907,
+      "conflicting_feature_combinations_count": 2759,
+      "conflicting_rows_total": 57012,
+      "conflicting_rows_pct_of_dataset": 16.2611,
+      "conflicting_benign_rows": 39184,
+      "conflicting_benign_pct_within_benign": 12.3141,
+      "conflicting_ransomware_rows": 17828,
+      "conflicting_ransomware_pct_within_ransomware": 55.0247
+    }
+  },
+  "ratio_extremes_investigation": {
+    "imbalanced-5": {
+      "dataset": "imbalanced-5",
+      "feature": "process_vs_parent_freq_ratio",
+      "overall_min": 3.0290179923668747e-06,
+      "overall_max": 3362.5,
+      "percentiles": {
+        "p50": 0.08906524504755559,
+        "p75": 0.24441751984006785,
+        "p90": 0.24441751984006785,
+        "p95": 0.24441751984006785,
+        "p99": 0.24441751984006785,
+        "p99.5": 5.830645161290323,
+        "p99.9": 56.99152542372882
+      },
+      "class_stats": {
+        "benign_0": {
+          "count": 318204,
+          "mean": 0.4750154466548364,
+          "std": 14.61572315115683,
+          "median": 0.08906524504755559,
+          "min": 3.0290179923668747e-06,
+          "max": 3362.5
+        },
+        "ransomware_1": {
+          "count": 15216,
+          "mean": 1.8554703713343834,
+          "std": 59.11431161720926,
+          "median": 0.013139880050887502,
+          "min": 3.0290179923668747e-06,
+          "max": 3362.5
+        }
+      },
+      "threshold_breakdown": {
+        "gt_1": {
+          "total_rows": 2618,
+          "benign_rows": 2252,
+          "benign_rate_within_benign_pct": 0.7077,
+          "ransomware_rows": 366,
+          "ransomware_rate_within_ransomware_pct": 2.4054
+        },
+        "gt_10": {
+          "total_rows": 1308,
+          "benign_rows": 1214,
+          "benign_rate_within_benign_pct": 0.3815,
+          "ransomware_rows": 94,
+          "ransomware_rate_within_ransomware_pct": 0.6178
+        },
+        "gt_50": {
+          "total_rows": 908,
+          "benign_rows": 831,
+          "benign_rate_within_benign_pct": 0.2612,
+          "ransomware_rows": 77,
+          "ransomware_rate_within_ransomware_pct": 0.506
+        },
+        "gt_100": {
+          "total_rows": 204,
+          "benign_rows": 187,
+          "benign_rate_within_benign_pct": 0.0588,
+          "ransomware_rows": 17,
+          "ransomware_rate_within_ransomware_pct": 0.1117
+        },
+        "gt_500": {
+          "total_rows": 59,
+          "benign_rows": 51,
+          "benign_rate_within_benign_pct": 0.016,
+          "ransomware_rows": 8,
+          "ransomware_rate_within_ransomware_pct": 0.0526
+        },
+        "gt_1000": {
+          "total_rows": 21,
+          "benign_rows": 13,
+          "benign_rate_within_benign_pct": 0.0041,
+          "ransomware_rows": 8,
+          "ransomware_rate_within_ransomware_pct": 0.0526
+        }
+      },
+      "top_15_rows": [
+        {
+          "process_vs_parent_freq_ratio": 3362.5,
+          "target-class": 0,
+          "target-class-name": "goodware",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 3362.5,
+          "target-class": 1,
+          "target-class-name": "LockBit-b65b65c3ccf923af7be7db31b3919120e47849cc3e870afdac1bc555fc25b200",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 3362.5,
+          "target-class": 1,
+          "target-class-name": "LockBit-5f227a96e12db3cb3d4f39028e7ee99526e7704301e25bb77fedf478a99f2739",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 2598.3333333333335,
+          "target-class": 0,
+          "target-class-name": "goodware",
+          "process_name_length": 8,
+          "path_length": 63,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 2598.3333333333335,
+          "target-class": 0,
+          "target-class-name": "goodware",
+          "process_name_length": 8,
+          "path_length": 56,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 2241.6666666666665,
+          "target-class": 1,
+          "target-class-name": "BlackBasta-723d1cf3d74fb3ce95a77ed9dff257a78c8af8e67a82963230dd073781074224",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 2241.6666666666665,
+          "target-class": 1,
+          "target-class-name": "BlackBasta-723d1cf3d74fb3ce95a77ed9dff257a78c8af8e67a82963230dd073781074224",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 2241.6666666666665,
+          "target-class": 1,
+          "target-class-name": "BlackBasta-7883f01096db9bcf090c2317749b6873036c27ba92451b212b8645770e1f0b8a",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 2241.6666666666665,
+          "target-class": 1,
+          "target-class-name": "BlackBasta-7883f01096db9bcf090c2317749b6873036c27ba92451b212b8645770e1f0b8a",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 2241.6666666666665,
+          "target-class": 1,
+          "target-class-name": "BlackBasta-3d8713641264c41cd6784c5569c1447299fba88633070e40e70bb3ae2b4c5a4e",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 2241.6666666666665,
+          "target-class": 1,
+          "target-class-name": "BlackBasta-3d8713641264c41cd6784c5569c1447299fba88633070e40e70bb3ae2b4c5a4e",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 1849.0,
+          "target-class": 0,
+          "target-class-name": "goodware",
+          "process_name_length": 10,
+          "path_length": 81,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 1681.25,
+          "target-class": 0,
+          "target-class-name": "goodware",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 1422.5,
+          "target-class": 0,
+          "target-class-name": "goodware",
+          "process_name_length": 10,
+          "path_length": 60,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 1333.25,
+          "target-class": 0,
+          "target-class-name": "goodware",
+          "process_name_length": 10,
+          "path_length": 68,
+          "file_name_entropy": 0.0
+        }
+      ]
+    },
+    "imbalanced-10": {
+      "dataset": "imbalanced-10",
+      "feature": "process_vs_parent_freq_ratio",
+      "overall_min": 2.88947192011188e-06,
+      "overall_max": 3664.0,
+      "percentiles": {
+        "p50": 0.08496203233896973,
+        "p75": 0.12510257625316398,
+        "p90": 0.23315726817766785,
+        "p95": 0.23315726817766785,
+        "p99": 0.8408450704225352,
+        "p99.5": 22.143712574850298,
+        "p99.9": 69.38461538461539
+      },
+      "class_stats": {
+        "benign_0": {
+          "count": 318204,
+          "mean": 0.5101837852690078,
+          "std": 15.285477751376066,
+          "median": 0.08496203233896973,
+          "min": 2.88947192011188e-06,
+          "max": 3664.0
+        },
+        "ransomware_1": {
+          "count": 32400,
+          "mean": 1.6319646199015843,
+          "std": 46.64489814238353,
+          "median": 0.12510257625316398,
+          "min": 2.88947192011188e-06,
+          "max": 3664.0
+        }
+      },
+      "threshold_breakdown": {
+        "gt_1": {
+          "total_rows": 3119,
+          "benign_rows": 2185,
+          "benign_rate_within_benign_pct": 0.6867,
+          "ransomware_rows": 934,
+          "ransomware_rate_within_ransomware_pct": 2.8827
+        },
+        "gt_10": {
+          "total_rows": 1915,
+          "benign_rows": 1205,
+          "benign_rate_within_benign_pct": 0.3787,
+          "ransomware_rows": 710,
+          "ransomware_rate_within_ransomware_pct": 2.1914
+        },
+        "gt_50": {
+          "total_rows": 913,
+          "benign_rows": 820,
+          "benign_rate_within_benign_pct": 0.2577,
+          "ransomware_rows": 93,
+          "ransomware_rate_within_ransomware_pct": 0.287
+        },
+        "gt_100": {
+          "total_rows": 212,
+          "benign_rows": 186,
+          "benign_rate_within_benign_pct": 0.0585,
+          "ransomware_rows": 26,
+          "ransomware_rate_within_ransomware_pct": 0.0802
+        },
+        "gt_500": {
+          "total_rows": 61,
+          "benign_rows": 51,
+          "benign_rate_within_benign_pct": 0.016,
+          "ransomware_rows": 10,
+          "ransomware_rate_within_ransomware_pct": 0.0309
+        },
+        "gt_1000": {
+          "total_rows": 23,
+          "benign_rows": 13,
+          "benign_rate_within_benign_pct": 0.0041,
+          "ransomware_rows": 10,
+          "ransomware_rate_within_ransomware_pct": 0.0309
+        }
+      },
+      "top_15_rows": [
+        {
+          "process_vs_parent_freq_ratio": 3664.0,
+          "target-class": 1,
+          "target-class-name": "LockBit-315d043b99f988ce9d9f69d7225292eb44623a97c1a029933b62ede699fa9f13",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 3664.0,
+          "target-class": 0,
+          "target-class-name": "goodware",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 3664.0,
+          "target-class": 1,
+          "target-class-name": "LockBit-5f227a96e12db3cb3d4f39028e7ee99526e7704301e25bb77fedf478a99f2739",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 2598.3333333333335,
+          "target-class": 0,
+          "target-class-name": "goodware",
+          "process_name_length": 8,
+          "path_length": 56,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 2598.3333333333335,
+          "target-class": 0,
+          "target-class-name": "goodware",
+          "process_name_length": 8,
+          "path_length": 63,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 2442.6666666666665,
+          "target-class": 1,
+          "target-class-name": "BlackBasta-882019d1024778e13841db975d5e60aaae1482fcf86ba669e819a68ce980d7d3",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 2442.6666666666665,
+          "target-class": 1,
+          "target-class-name": "BlackBasta-7883f01096db9bcf090c2317749b6873036c27ba92451b212b8645770e1f0b8a",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 2442.6666666666665,
+          "target-class": 1,
+          "target-class-name": "BlackBasta-723d1cf3d74fb3ce95a77ed9dff257a78c8af8e67a82963230dd073781074224",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 2442.6666666666665,
+          "target-class": 1,
+          "target-class-name": "BlackBasta-723d1cf3d74fb3ce95a77ed9dff257a78c8af8e67a82963230dd073781074224",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 2442.6666666666665,
+          "target-class": 1,
+          "target-class-name": "BlackBasta-7883f01096db9bcf090c2317749b6873036c27ba92451b212b8645770e1f0b8a",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 2442.6666666666665,
+          "target-class": 1,
+          "target-class-name": "BlackBasta-882019d1024778e13841db975d5e60aaae1482fcf86ba669e819a68ce980d7d3",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 1849.0,
+          "target-class": 0,
+          "target-class-name": "goodware",
+          "process_name_length": 10,
+          "path_length": 81,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 1832.0,
+          "target-class": 1,
+          "target-class-name": "BlackBasta-9bbe6414ce22cb5e19f294004cb5cdbc883479d99629ddcdb5b70e9806306e42",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 1832.0,
+          "target-class": 1,
+          "target-class-name": "BlackBasta-9bbe6414ce22cb5e19f294004cb5cdbc883479d99629ddcdb5b70e9806306e42",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        },
+        {
+          "process_vs_parent_freq_ratio": 1832.0,
+          "target-class": 0,
+          "target-class-name": "goodware",
+          "process_name_length": 7,
+          "path_length": 27,
+          "file_name_entropy": 0.0
+        }
+      ]
+    }
+  }
+}

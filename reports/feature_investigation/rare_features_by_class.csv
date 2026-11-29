@@ -1,0 +1,13 @@
+dataset,feature,overall_zero_pct,overall_eq_1_count,overall_gt_0_count,benign_eq_1_count,benign_eq_1_rate_pct,ransomware_eq_1_count,ransomware_eq_1_rate_pct,ransomware_to_benign_rate_ratio_eq_1,benign_gt_0_count,ransomware_gt_0_count
+imbalanced-5,driver-related,99.9832,56,56,56,0.0176,0,0.0,0.0,56,0
+imbalanced-5,network-related,99.0262,3247,3247,3083,0.9689,164,1.0778,1.1124,3083,164
+imbalanced-5,Process_Create,99.0154,3283,3283,2800,0.8799,483,3.1743,3.6074,2800,483
+imbalanced-5,Pipe_Created,98.3867,5379,5379,4409,1.3856,970,6.3749,4.6008,4409,970
+imbalanced-5,extension_similarity,98.8765,3746,3746,3150,0.9899,596,3.9169,3.9568,3150,596
+imbalanced-5,parent_is_system_executable,99.3183,2273,2273,1829,0.5748,444,2.918,5.0766,1829,444
+imbalanced-10,driver-related,99.984,56,56,56,0.0176,0,0.0,0.0,56,0
+imbalanced-10,network-related,99.0608,3293,3293,3083,0.9689,210,0.6481,0.669,3083,210
+imbalanced-10,Process_Create,98.7099,4523,4523,2800,0.8799,1723,5.3179,6.0435,2800,1723
+imbalanced-10,Pipe_Created,98.4906,5292,5292,4409,1.3856,883,2.7253,1.9669,4409,883
+imbalanced-10,extension_similarity,98.5391,5122,5122,3150,0.9899,1972,6.0864,6.1483,3150,1972
+imbalanced-10,parent_is_system_executable,99.2556,2610,2610,1829,0.5748,781,2.4105,4.1937,1829,781

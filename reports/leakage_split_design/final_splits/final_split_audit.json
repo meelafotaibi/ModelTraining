@@ -1,0 +1,58 @@
+[
+    {
+        "dataset": "imbalanced-5",
+        "track": "Track-A",
+        "overlaps": {
+            "train_vs_validation": 0,
+            "train_vs_test": 0,
+            "validation_vs_test": 0
+        },
+        "ransomware_test_rows": 15216,
+        "ransomware_test_samples": 17,
+        "goodware_train_rows": 222742,
+        "goodware_validation_rows": 47731,
+        "goodware_test_rows": 47731
+    },
+    {
+        "dataset": "imbalanced-5",
+        "track": "Track-B",
+        "overlaps": {
+            "train_vs_validation": 0,
+            "train_vs_test": 0,
+            "validation_vs_test": 0
+        },
+        "ransomware_test_rows": 15216,
+        "ransomware_test_samples": 17,
+        "goodware_train_rows": 222742,
+        "goodware_validation_rows": 47731,
+        "goodware_test_rows": 47731
+    },
+    {
+        "dataset": "imbalanced-10",
+        "track": "Track-A",
+        "overlaps": {
+            "train_vs_validation": 0,
+            "train_vs_test": 0,
+            "validation_vs_test": 0
+        },
+        "ransomware_test_rows": 32400,
+        "ransomware_test_samples": 20,
+        "goodware_train_rows": 222742,
+        "goodware_validation_rows": 47731,
+        "goodware_test_rows": 47731
+    },
+    {
+        "dataset": "imbalanced-10",
+        "track": "Track-B",
+        "overlaps": {
+            "train_vs_validation": 0,
+            "train_vs_test": 0,
+            "validation_vs_test": 0
+        },
+        "ransomware_test_rows": 32400,
+        "ransomware_test_samples": 20,
+        "goodware_train_rows": 222742,
+        "goodware_validation_rows": 47731,
+        "goodware_test_rows": 47731
+    }
+]
