@@ -1,0 +1,3480 @@
+[
+    {
+        "file": "dataset-drift-all.csv",
+        "source_archive": "dataset-drift.zip",
+        "total_rows": 484753,
+        "total_columns": 71,
+        "columns": [
+            "@timestamp",
+            "event.code",
+            "event.type",
+            "log.level",
+            "event.category",
+            "event.action",
+            "rule.name",
+            "user.domain",
+            "user.name",
+            "process.executable",
+            "file.path",
+            "process.hash.md5",
+            "winlog.event_data.EventType",
+            "registry.path",
+            "winlog.event_data.Description",
+            "winlog.event_data.Signed",
+            "winlog.event_data.SignatureStatus",
+            "winlog.event_data.Signature",
+            "winlog.event_data.Product",
+            "file.pe.original_file_name",
+            "file.pe.file_version",
+            "winlog.event_data.Company",
+            "winlog.event_data.Type",
+            "winlog.event_data.TerminalSessionId",
+            "winlog.event_data.TargetUser",
+            "winlog.event_data.TargetProcessId",
+            "winlog.event_data.TargetProcessGUID",
+            "winlog.event_data.TargetImage",
+            "winlog.event_data.SourceUser",
+            "process.thread.id",
+            "source.port",
+            "source.ip",
+            "destination.port",
+            "destination.ip",
+            "winlog.event_data.CallTrace",
+            "process.working_directory",
+            "file.name",
+            "winlog.event_data.ParentUser",
+            "process.parent.pid",
+            "process.parent.executable",
+            "winlog.event_data.LogonId",
+            "winlog.event_data.IntegrityLevel",
+            "winlog.event_data.GrantedAccess",
+            "sysmon.file.is_executable",
+            "sysmon.dns.status",
+            "dns.question.name",
+            "network.transport",
+            "network.direction",
+            "File_Delete_archived",
+            "File_created",
+            "File_creation_time_changed",
+            "Pipe_Created",
+            "Process_Create",
+            "Registry_value_set",
+            "process-related",
+            "file-related",
+            "network-related",
+            "driver-related",
+            "registry-related",
+            "suspicious_path",
+            "system_executable",
+            "path_length",
+            "directory_depth",
+            "process_vs_parent_freq_ratio",
+            "process_name_length",
+            "executable_depth_diff",
+            "parent_is_system_executable",
+            "extension_similarity",
+            "file_name_entropy",
+            "target-class-name",
+            "target-class"
+        ],
+        "column_profiles": {
+            "@timestamp": {
+                "dtype": "str",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 0,
+                "text_non_null_count": 484753,
+                "sample_values": [
+                    "Oct 16, 2024 @ 16:44:31.522000",
+                    "Oct 16, 2024 @ 16:44:32.349000",
+                    "Oct 16, 2024 @ 16:44:32.399000",
+                    "Oct 16, 2024 @ 16:44:32.432000",
+                    "Oct 16, 2024 @ 16:44:32.497000",
+                    "Oct 16, 2024 @ 18:17:30.915000",
+                    "Oct 17, 2024 @ 14:38:15.355000",
+                    "Oct 17, 2024 @ 15:38:48.070000",
+                    "Oct 17, 2024 @ 17:22:10.663000",
+                    "Oct 17, 2024 @ 21:42:19.862000",
+                    "Oct 17, 2024 @ 23:12:24.203000",
+                    "Oct 18, 2024 @ 03:27:23.113000",
+                    "Oct 18, 2024 @ 22:13:03.464000",
+                    "Oct 19, 2024 @ 01:27:03.104000"
+                ],
+                "unique_sample_values": 14
+            },
+            "event.code": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "11",
+                    "13",
+                    "12",
+                    "23",
+                    "2",
+                    "10",
+                    "17"
+                ],
+                "unique_sample_values": 7
+            },
+            "event.type": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.003372194",
+                    "0.012278716",
+                    "0.009627171",
+                    "-0.002848906",
+                    "0.0"
+                ],
+                "unique_sample_values": 5
+            },
+            "log.level": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.014272474"
+                ],
+                "unique_sample_values": 1
+            },
+            "event.category": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.00588893",
+                    "0.001814245",
+                    "-0.011220767",
+                    "0.0"
+                ],
+                "unique_sample_values": 4
+            },
+            "event.action": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.002115642",
+                    "0.001895565",
+                    "-0.001818457",
+                    "-0.006019406",
+                    "-0.001921051",
+                    "-0.00891164",
+                    "-0.002156217"
+                ],
+                "unique_sample_values": 7
+            },
+            "rule.name": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.006641395",
+                    "0.0",
+                    "-0.010928221",
+                    "-0.007273961",
+                    "0.002287677",
+                    "0.006944518"
+                ],
+                "unique_sample_values": 6
+            },
+            "user.domain": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.006687641",
+                    "0.003159695",
+                    "0.0"
+                ],
+                "unique_sample_values": 3
+            },
+            "user.name": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.008076096",
+                    "0.003646551",
+                    "-4.01e-06",
+                    "-0.009912523",
+                    "0.0"
+                ],
+                "unique_sample_values": 5
+            },
+            "process.executable": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.008847906",
+                    "0.000889879",
+                    "-0.001865349",
+                    "-0.006324307",
+                    "-0.010526532",
+                    "-0.004700635",
+                    "-0.002314263",
+                    "-0.008751296"
+                ],
+                "unique_sample_values": 8
+            },
+            "file.path": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.003817745",
+                    "0.003052655",
+                    "0.003308794",
+                    "0.0",
+                    "-0.002752853",
+                    "0.003741216",
+                    "-0.004939108",
+                    "0.001785444",
+                    "0.000266472",
+                    "-0.010665045"
+                ],
+                "unique_sample_values": 10
+            },
+            "process.hash.md5": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.001002458",
+                    "-0.020807959",
+                    "-0.015102813",
+                    "-0.012859579",
+                    "-0.022098052"
+                ],
+                "unique_sample_values": 6
+            },
+            "winlog.event_data.EventType": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.012675612",
+                    "-0.000569299",
+                    "-0.009781819",
+                    "0.002408237"
+                ],
+                "unique_sample_values": 5
+            },
+            "registry.path": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.004371079",
+                    "0.001537727",
+                    "-0.003851465",
+                    "-0.001865261",
+                    "-0.002034911"
+                ],
+                "unique_sample_values": 6
+            },
+            "winlog.event_data.Description": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.000604496",
+                    "-0.003191501"
+                ],
+                "unique_sample_values": 3
+            },
+            "winlog.event_data.Signed": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.030734309"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.SignatureStatus": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.007844886"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.Signature": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.00438956"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.Product": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.001517663"
+                ],
+                "unique_sample_values": 2
+            },
+            "file.pe.original_file_name": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.003486196",
+                    "0.003766125"
+                ],
+                "unique_sample_values": 3
+            },
+            "file.pe.file_version": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.013881898",
+                    "-0.013986457"
+                ],
+                "unique_sample_values": 3
+            },
+            "winlog.event_data.Company": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.010428692"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.Type": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.TerminalSessionId": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.TargetUser": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.007078271",
+                    "-0.005555117"
+                ],
+                "unique_sample_values": 3
+            },
+            "winlog.event_data.TargetProcessId": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.010029315",
+                    "-0.011870127",
+                    "-0.011316771"
+                ],
+                "unique_sample_values": 4
+            },
+            "winlog.event_data.TargetProcessGUID": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.005422719",
+                    "-0.001469062",
+                    "-0.00038594"
+                ],
+                "unique_sample_values": 4
+            },
+            "winlog.event_data.TargetImage": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.008154674",
+                    "-0.006640043",
+                    "-0.002314263"
+                ],
+                "unique_sample_values": 4
+            },
+            "winlog.event_data.SourceUser": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.007078271",
+                    "-0.005555117"
+                ],
+                "unique_sample_values": 3
+            },
+            "process.thread.id": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.019492239",
+                    "-0.007769475",
+                    "-0.004098266"
+                ],
+                "unique_sample_values": 4
+            },
+            "source.port": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "source.ip": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "destination.port": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "destination.ip": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.CallTrace": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.001788222",
+                    "-0.001876197"
+                ],
+                "unique_sample_values": 3
+            },
+            "process.working_directory": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "file.name": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.000956453",
+                    "-0.002425416",
+                    "-0.00140086",
+                    "0.0",
+                    "-0.002392201",
+                    "0.01159814",
+                    "-0.002333235",
+                    "-0.002686198",
+                    "0.002301058",
+                    "0.000620553",
+                    "-0.004046099"
+                ],
+                "unique_sample_values": 11
+            },
+            "winlog.event_data.ParentUser": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "process.parent.pid": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "process.parent.executable": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.LogonId": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.IntegrityLevel": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.GrantedAccess": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.007263787",
+                    "0.008664879"
+                ],
+                "unique_sample_values": 3
+            },
+            "sysmon.file.is_executable": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.008883913",
+                    "-0.030734309"
+                ],
+                "unique_sample_values": 3
+            },
+            "sysmon.dns.status": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "dns.question.name": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "network.transport": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "network.direction": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "File_Delete_archived": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0",
+                    "1"
+                ],
+                "unique_sample_values": 2
+            },
+            "File_created": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "1",
+                    "0"
+                ],
+                "unique_sample_values": 2
+            },
+            "File_creation_time_changed": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0",
+                    "1"
+                ],
+                "unique_sample_values": 2
+            },
+            "Pipe_Created": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0",
+                    "1"
+                ],
+                "unique_sample_values": 2
+            },
+            "Process_Create": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0"
+                ],
+                "unique_sample_values": 1
+            },
+            "Registry_value_set": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0",
+                    "1"
+                ],
+                "unique_sample_values": 2
+            },
+            "process-related": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0",
+                    "1"
+                ],
+                "unique_sample_values": 2
+            },
+            "file-related": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "1",
+                    "0"
+                ],
+                "unique_sample_values": 2
+            },
+            "network-related": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0"
+                ],
+                "unique_sample_values": 1
+            },
+            "driver-related": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0"
+                ],
+                "unique_sample_values": 1
+            },
+            "registry-related": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0",
+                    "1"
+                ],
+                "unique_sample_values": 2
+            },
+            "suspicious_path": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0",
+                    "1"
+                ],
+                "unique_sample_values": 2
+            },
+            "system_executable": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "1",
+                    "0"
+                ],
+                "unique_sample_values": 2
+            },
+            "path_length": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "31",
+                    "77",
+                    "82",
+                    "40",
+                    "38",
+                    "56",
+                    "89",
+                    "170"
+                ],
+                "unique_sample_values": 8
+            },
+            "directory_depth": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "3",
+                    "6",
+                    "4",
+                    "5",
+                    "2"
+                ],
+                "unique_sample_values": 5
+            },
+            "process_vs_parent_freq_ratio": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.251638353",
+                    "0.000809167",
+                    "0.061960292",
+                    "0.074944897",
+                    "0.169537384",
+                    "0.08732684",
+                    "0.00042987"
+                ],
+                "unique_sample_values": 7
+            },
+            "process_name_length": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "11",
+                    "54",
+                    "10",
+                    "19",
+                    "28",
+                    "68"
+                ],
+                "unique_sample_values": 6
+            },
+            "executable_depth_diff": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "3",
+                    "6",
+                    "4",
+                    "5",
+                    "2"
+                ],
+                "unique_sample_values": 5
+            },
+            "parent_is_system_executable": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0"
+                ],
+                "unique_sample_values": 1
+            },
+            "extension_similarity": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0"
+                ],
+                "unique_sample_values": 1
+            },
+            "file_name_entropy": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "3.238901257",
+                    "3.725480557",
+                    "0.0",
+                    "3.616874606",
+                    "3.277613437",
+                    "3.026986833",
+                    "3.0",
+                    "3.708132065",
+                    "3.281036113",
+                    "2.521640636",
+                    "3.584962501"
+                ],
+                "unique_sample_values": 11
+            },
+            "target-class-name": {
+                "dtype": "str",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 0,
+                "text_non_null_count": 484753,
+                "sample_values": [
+                    "goodware",
+                    "Medusa",
+                    "BlackBasta",
+                    "Meow",
+                    "Lynx"
+                ],
+                "unique_sample_values": 5
+            },
+            "target-class": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0",
+                    "1"
+                ],
+                "unique_sample_values": 2
+            }
+        },
+        "target_class_distribution": {
+            "0": 250011,
+            "1": 234742
+        },
+        "target_class_name_distribution": {
+            "goodware": 250011,
+            "Lynx": 26125,
+            "Akira": 39075,
+            "BlackBasta": 28106,
+            "LockBit": 41395,
+            "CyberVolk": 31396,
+            "Meow": 22820,
+            "Medusa": 45825
+        },
+        "timestamp_validation": {
+            "non_null_timestamps": 484753,
+            "invalid_timestamps": 484753
+        }
+    },
+    {
+        "file": "dataset-drift-fasttext.csv",
+        "source_archive": "dataset-drift.zip",
+        "total_rows": 484753,
+        "total_columns": 50,
+        "columns": [
+            "@timestamp",
+            "event.code",
+            "event.type",
+            "log.level",
+            "event.category",
+            "event.action",
+            "rule.name",
+            "user.domain",
+            "user.name",
+            "process.executable",
+            "file.path",
+            "process.hash.md5",
+            "winlog.event_data.EventType",
+            "registry.path",
+            "winlog.event_data.Description",
+            "winlog.event_data.Signed",
+            "winlog.event_data.SignatureStatus",
+            "winlog.event_data.Signature",
+            "winlog.event_data.Product",
+            "file.pe.original_file_name",
+            "file.pe.file_version",
+            "winlog.event_data.Company",
+            "winlog.event_data.Type",
+            "winlog.event_data.TerminalSessionId",
+            "winlog.event_data.TargetUser",
+            "winlog.event_data.TargetProcessId",
+            "winlog.event_data.TargetProcessGUID",
+            "winlog.event_data.TargetImage",
+            "winlog.event_data.SourceUser",
+            "process.thread.id",
+            "source.port",
+            "source.ip",
+            "destination.port",
+            "destination.ip",
+            "winlog.event_data.CallTrace",
+            "process.working_directory",
+            "file.name",
+            "winlog.event_data.ParentUser",
+            "process.parent.pid",
+            "process.parent.executable",
+            "winlog.event_data.LogonId",
+            "winlog.event_data.IntegrityLevel",
+            "winlog.event_data.GrantedAccess",
+            "sysmon.file.is_executable",
+            "sysmon.dns.status",
+            "dns.question.name",
+            "network.transport",
+            "network.direction",
+            "target-class-name",
+            "target-class"
+        ],
+        "column_profiles": {
+            "@timestamp": {
+                "dtype": "str",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 0,
+                "text_non_null_count": 484753,
+                "sample_values": [
+                    "Oct 16, 2024 @ 16:44:31.522000",
+                    "Oct 16, 2024 @ 16:44:32.349000",
+                    "Oct 16, 2024 @ 16:44:32.399000",
+                    "Oct 16, 2024 @ 16:44:32.432000",
+                    "Oct 16, 2024 @ 16:44:32.497000",
+                    "Oct 16, 2024 @ 18:17:30.915000",
+                    "Oct 17, 2024 @ 14:38:15.355000",
+                    "Oct 17, 2024 @ 15:38:48.070000",
+                    "Oct 17, 2024 @ 17:22:10.663000",
+                    "Oct 17, 2024 @ 21:42:19.862000",
+                    "Oct 17, 2024 @ 23:12:24.203000",
+                    "Oct 18, 2024 @ 03:27:23.113000",
+                    "Oct 18, 2024 @ 22:13:03.464000",
+                    "Oct 19, 2024 @ 01:27:03.104000"
+                ],
+                "unique_sample_values": 14
+            },
+            "event.code": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "11",
+                    "13",
+                    "12",
+                    "23",
+                    "2",
+                    "10",
+                    "17"
+                ],
+                "unique_sample_values": 7
+            },
+            "event.type": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.003372194",
+                    "0.012278716",
+                    "0.009627171",
+                    "-0.002848906",
+                    "0.0"
+                ],
+                "unique_sample_values": 5
+            },
+            "log.level": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.014272474"
+                ],
+                "unique_sample_values": 1
+            },
+            "event.category": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.00588893",
+                    "0.001814245",
+                    "-0.011220767",
+                    "0.0"
+                ],
+                "unique_sample_values": 4
+            },
+            "event.action": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.002115642",
+                    "0.001895565",
+                    "-0.001818457",
+                    "-0.006019406",
+                    "-0.001921051",
+                    "-0.00891164",
+                    "-0.002156217"
+                ],
+                "unique_sample_values": 7
+            },
+            "rule.name": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.006641395",
+                    "0.0",
+                    "-0.010928221",
+                    "-0.007273961",
+                    "0.002287677",
+                    "0.006944518"
+                ],
+                "unique_sample_values": 6
+            },
+            "user.domain": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.006687641",
+                    "0.003159695",
+                    "0.0"
+                ],
+                "unique_sample_values": 3
+            },
+            "user.name": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.008076096",
+                    "0.003646551",
+                    "-4.01e-06",
+                    "-0.009912523",
+                    "0.0"
+                ],
+                "unique_sample_values": 5
+            },
+            "process.executable": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.008847906",
+                    "0.000889879",
+                    "-0.001865349",
+                    "-0.006324307",
+                    "-0.010526532",
+                    "-0.004700635",
+                    "-0.002314263",
+                    "-0.008751296"
+                ],
+                "unique_sample_values": 8
+            },
+            "file.path": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.003817745",
+                    "0.003052655",
+                    "0.003308794",
+                    "0.0",
+                    "-0.002752853",
+                    "0.003741216",
+                    "-0.004939108",
+                    "0.001785444",
+                    "0.000266472",
+                    "-0.010665045"
+                ],
+                "unique_sample_values": 10
+            },
+            "process.hash.md5": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.001002458",
+                    "-0.020807959",
+                    "-0.015102813",
+                    "-0.012859579",
+                    "-0.022098052"
+                ],
+                "unique_sample_values": 6
+            },
+            "winlog.event_data.EventType": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.012675612",
+                    "-0.000569299",
+                    "-0.009781819",
+                    "0.002408237"
+                ],
+                "unique_sample_values": 5
+            },
+            "registry.path": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.004371079",
+                    "0.001537727",
+                    "-0.003851465",
+                    "-0.001865261",
+                    "-0.002034911"
+                ],
+                "unique_sample_values": 6
+            },
+            "winlog.event_data.Description": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.000604496",
+                    "-0.003191501"
+                ],
+                "unique_sample_values": 3
+            },
+            "winlog.event_data.Signed": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.030734309"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.SignatureStatus": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.007844886"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.Signature": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.00438956"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.Product": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.001517663"
+                ],
+                "unique_sample_values": 2
+            },
+            "file.pe.original_file_name": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.003486196",
+                    "0.003766125"
+                ],
+                "unique_sample_values": 3
+            },
+            "file.pe.file_version": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.013881898",
+                    "-0.013986457"
+                ],
+                "unique_sample_values": 3
+            },
+            "winlog.event_data.Company": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.010428692"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.Type": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.TerminalSessionId": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.TargetUser": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.007078271",
+                    "-0.005555117"
+                ],
+                "unique_sample_values": 3
+            },
+            "winlog.event_data.TargetProcessId": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.010029315",
+                    "-0.011870127",
+                    "-0.011316771"
+                ],
+                "unique_sample_values": 4
+            },
+            "winlog.event_data.TargetProcessGUID": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.005422719",
+                    "-0.001469062",
+                    "-0.00038594"
+                ],
+                "unique_sample_values": 4
+            },
+            "winlog.event_data.TargetImage": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.008154674",
+                    "-0.006640043",
+                    "-0.002314263"
+                ],
+                "unique_sample_values": 4
+            },
+            "winlog.event_data.SourceUser": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.007078271",
+                    "-0.005555117"
+                ],
+                "unique_sample_values": 3
+            },
+            "process.thread.id": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.019492239",
+                    "-0.007769475",
+                    "-0.004098266"
+                ],
+                "unique_sample_values": 4
+            },
+            "source.port": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "source.ip": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "destination.port": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "destination.ip": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.CallTrace": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.001788222",
+                    "-0.001876197"
+                ],
+                "unique_sample_values": 3
+            },
+            "process.working_directory": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "file.name": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.000956453",
+                    "-0.002425416",
+                    "-0.00140086",
+                    "0.0",
+                    "-0.002392201",
+                    "0.01159814",
+                    "-0.002333235",
+                    "-0.002686198",
+                    "0.002301058",
+                    "0.000620553",
+                    "-0.004046099"
+                ],
+                "unique_sample_values": 11
+            },
+            "winlog.event_data.ParentUser": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "process.parent.pid": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "process.parent.executable": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.LogonId": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.IntegrityLevel": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.GrantedAccess": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.007263787",
+                    "0.008664879"
+                ],
+                "unique_sample_values": 3
+            },
+            "sysmon.file.is_executable": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.008883913",
+                    "-0.030734309"
+                ],
+                "unique_sample_values": 3
+            },
+            "sysmon.dns.status": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "dns.question.name": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "network.transport": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "network.direction": {
+                "dtype": "float64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "target-class-name": {
+                "dtype": "str",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 0,
+                "text_non_null_count": 484753,
+                "sample_values": [
+                    "goodware",
+                    "Medusa",
+                    "BlackBasta",
+                    "Meow",
+                    "Lynx"
+                ],
+                "unique_sample_values": 5
+            },
+            "target-class": {
+                "dtype": "int64",
+                "non_null_count": 484753,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 484753,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0",
+                    "1"
+                ],
+                "unique_sample_values": 2
+            }
+        },
+        "target_class_distribution": {
+            "0": 250011,
+            "1": 234742
+        },
+        "target_class_name_distribution": {
+            "goodware": 250011,
+            "Lynx": 26125,
+            "Akira": 39075,
+            "BlackBasta": 28106,
+            "LockBit": 41395,
+            "CyberVolk": 31396,
+            "Meow": 22820,
+            "Medusa": 45825
+        },
+        "timestamp_validation": {
+            "non_null_timestamps": 484753,
+            "invalid_timestamps": 484753
+        }
+    },
+    {
+        "file": "dataset-imbalanced-5-fasttext.csv",
+        "source_archive": "dataset-imbalanced-5.zip",
+        "total_rows": 333420,
+        "total_columns": 50,
+        "columns": [
+            "@timestamp",
+            "event.code",
+            "event.type",
+            "log.level",
+            "event.category",
+            "event.action",
+            "rule.name",
+            "user.domain",
+            "user.name",
+            "process.executable",
+            "file.path",
+            "process.hash.md5",
+            "winlog.event_data.EventType",
+            "registry.path",
+            "winlog.event_data.Description",
+            "winlog.event_data.Signed",
+            "winlog.event_data.SignatureStatus",
+            "winlog.event_data.Signature",
+            "winlog.event_data.Product",
+            "file.pe.original_file_name",
+            "file.pe.file_version",
+            "winlog.event_data.Company",
+            "winlog.event_data.Type",
+            "winlog.event_data.TerminalSessionId",
+            "winlog.event_data.TargetUser",
+            "winlog.event_data.TargetProcessId",
+            "winlog.event_data.TargetProcessGUID",
+            "winlog.event_data.TargetImage",
+            "winlog.event_data.SourceUser",
+            "process.thread.id",
+            "source.port",
+            "source.ip",
+            "destination.port",
+            "destination.ip",
+            "winlog.event_data.CallTrace",
+            "process.working_directory",
+            "file.name",
+            "winlog.event_data.ParentUser",
+            "process.parent.pid",
+            "process.parent.executable",
+            "winlog.event_data.LogonId",
+            "winlog.event_data.IntegrityLevel",
+            "winlog.event_data.GrantedAccess",
+            "sysmon.file.is_executable",
+            "sysmon.dns.status",
+            "dns.question.name",
+            "network.transport",
+            "network.direction",
+            "target-class-name",
+            "target-class"
+        ],
+        "column_profiles": {
+            "@timestamp": {
+                "dtype": "str",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 0,
+                "text_non_null_count": 333420,
+                "sample_values": [
+                    "02:04.0",
+                    "02:04.2",
+                    "02:31.3",
+                    "02:44.1",
+                    "02:45.9",
+                    "26:43.3",
+                    "00:38.3",
+                    "35:31.1",
+                    "35:19.9",
+                    "47:11.7",
+                    "12:18.4"
+                ],
+                "unique_sample_values": 11
+            },
+            "event.code": {
+                "dtype": "int64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "13",
+                    "11",
+                    "7",
+                    "2",
+                    "10"
+                ],
+                "unique_sample_values": 5
+            },
+            "event.type": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.012278716",
+                    "0.003372194",
+                    "-0.002848906",
+                    "0.001696004"
+                ],
+                "unique_sample_values": 4
+            },
+            "log.level": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.014272474"
+                ],
+                "unique_sample_values": 1
+            },
+            "event.category": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.001814245",
+                    "-0.00588893",
+                    "-0.011220767"
+                ],
+                "unique_sample_values": 3
+            },
+            "event.action": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.001895565",
+                    "-0.002115642",
+                    "-0.002266863",
+                    "-0.001921051",
+                    "-0.00891164"
+                ],
+                "unique_sample_values": 5
+            },
+            "rule.name": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.002301895",
+                    "-0.006641395",
+                    "-0.007273961",
+                    "-0.000140162"
+                ],
+                "unique_sample_values": 5
+            },
+            "user.domain": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.003159695",
+                    "-0.006687641",
+                    "0.0"
+                ],
+                "unique_sample_values": 3
+            },
+            "user.name": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.009912523",
+                    "0.003646551",
+                    "-4.01e-06",
+                    "0.0"
+                ],
+                "unique_sample_values": 4
+            },
+            "process.executable": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.004039187",
+                    "-0.008847906",
+                    "-0.00534882",
+                    "-0.010526532",
+                    "-0.001787951",
+                    "-0.004700635",
+                    "0.002808661"
+                ],
+                "unique_sample_values": 7
+            },
+            "file.path": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.004690513",
+                    "-0.000629215",
+                    "-0.003932914",
+                    "-0.006042696",
+                    "-0.001169415",
+                    "0.002101206",
+                    "-0.001544177"
+                ],
+                "unique_sample_values": 8
+            },
+            "process.hash.md5": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.001305418"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.EventType": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.012675612",
+                    "0.0",
+                    "0.002408237"
+                ],
+                "unique_sample_values": 3
+            },
+            "registry.path": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.003959746",
+                    "0.00094973",
+                    "0.001796118",
+                    "0.001830889",
+                    "0.0",
+                    "-0.000729411"
+                ],
+                "unique_sample_values": 6
+            },
+            "winlog.event_data.Description": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.004592057",
+                    "-0.006089784",
+                    "-0.003007973",
+                    "-0.005865384"
+                ],
+                "unique_sample_values": 5
+            },
+            "winlog.event_data.Signed": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.030734309"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.SignatureStatus": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.007844886"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.Signature": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.00438956",
+                    "0.010428692"
+                ],
+                "unique_sample_values": 3
+            },
+            "winlog.event_data.Product": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.001517663",
+                    "0.006953418",
+                    "-0.003007973"
+                ],
+                "unique_sample_values": 4
+            },
+            "file.pe.original_file_name": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.004616277",
+                    "0.002786351",
+                    "-0.012234673"
+                ],
+                "unique_sample_values": 4
+            },
+            "file.pe.file_version": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.014252463",
+                    "-0.010642703",
+                    "-0.012896035"
+                ],
+                "unique_sample_values": 4
+            },
+            "winlog.event_data.Company": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.010428692"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.Type": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.TerminalSessionId": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.010249678"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.TargetUser": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.005555117"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.TargetProcessId": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.009612301",
+                    "-0.007760906",
+                    "0.009662282",
+                    "-0.000342124"
+                ],
+                "unique_sample_values": 5
+            },
+            "winlog.event_data.TargetProcessGUID": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.001194334",
+                    "-0.003852674",
+                    "-0.002865329",
+                    "0.000438304"
+                ],
+                "unique_sample_values": 5
+            },
+            "winlog.event_data.TargetImage": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.002319948"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.SourceUser": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.004459764"
+                ],
+                "unique_sample_values": 2
+            },
+            "process.thread.id": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.003926594"
+                ],
+                "unique_sample_values": 2
+            },
+            "source.port": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "source.ip": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "destination.port": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "destination.ip": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.CallTrace": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.000167621",
+                    "-2.31e-05"
+                ],
+                "unique_sample_values": 3
+            },
+            "process.working_directory": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.005874706",
+                    "0.001124228"
+                ],
+                "unique_sample_values": 3
+            },
+            "file.name": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.00526137",
+                    "0.004616277",
+                    "-0.008237286",
+                    "-0.010219418",
+                    "0.000149835",
+                    "0.000783912",
+                    "0.002786351"
+                ],
+                "unique_sample_values": 8
+            },
+            "winlog.event_data.ParentUser": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.005555117"
+                ],
+                "unique_sample_values": 2
+            },
+            "process.parent.pid": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.001500491",
+                    "-0.010999192"
+                ],
+                "unique_sample_values": 3
+            },
+            "process.parent.executable": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.002454229",
+                    "-0.001829234"
+                ],
+                "unique_sample_values": 3
+            },
+            "winlog.event_data.LogonId": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.007575308"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.IntegrityLevel": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.009912691",
+                    "0.012366809"
+                ],
+                "unique_sample_values": 3
+            },
+            "winlog.event_data.GrantedAccess": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.016764769"
+                ],
+                "unique_sample_values": 2
+            },
+            "sysmon.file.is_executable": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "sysmon.dns.status": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "dns.question.name": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "network.transport": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "network.direction": {
+                "dtype": "float64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "target-class-name": {
+                "dtype": "str",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 0,
+                "text_non_null_count": 333420,
+                "sample_values": [
+                    "goodware"
+                ],
+                "unique_sample_values": 1
+            },
+            "target-class": {
+                "dtype": "int64",
+                "non_null_count": 333420,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 333420,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0"
+                ],
+                "unique_sample_values": 1
+            }
+        },
+        "target_class_distribution": {
+            "0": 318204,
+            "1": 15216
+        },
+        "target_class_name_distribution": {
+            "goodware": 318204,
+            "Medusa-26af2222204fca27c0fdabf9eefbfdb638a8a9322b297119f85cce3c708090f0": 2500,
+            "LockBit-3c4fb5a1a8cdc44675df9d61c55a83b6f017a84cb01b06053b8f3953f9794d90": 703,
+            "Akira-87b4020bcd3fad1f5711e6801ca269ef5852256eeaf350f4dde2dc46c576262d": 595,
+            "Akira-9fd1338920e1e43932073399d021ef0cebfeb140100dd6f13b9143b37093131d": 583,
+            "BlackBasta-723d1cf3d74fb3ce95a77ed9dff257a78c8af8e67a82963230dd073781074224": 554,
+            "Lynx-b378b7ef0f906358eec595777a50f9bb5cc7bb6635e0f031d65b818a26bdc4ee": 373,
+            "LockBit-b65b65c3ccf923af7be7db31b3919120e47849cc3e870afdac1bc555fc25b200": 1471,
+            "BlackBasta-3d8713641264c41cd6784c5569c1447299fba88633070e40e70bb3ae2b4c5a4e": 579,
+            "LockBit-438f5a1fb09af237ae99326f03cf8af16d8c7f03d5a787948aea4f98d6b594cd": 246,
+            "LockBit-5f227a96e12db3cb3d4f39028e7ee99526e7704301e25bb77fedf478a99f2739": 265,
+            "CyberVolk-102276ae1f518745695fe8f291bf6e69856b91723244881561bb1a2338d54b12": 2079,
+            "Akira-1ec34305e593c27bb95d538d45b6a17433e71fa1c1877ce78bf2dbda6839f218": 1083,
+            "Meow-435a917a2ad1adbe35e97247d7c2dc0d50be12b2d1a311d5b2a7b28dd315fc33": 225,
+            "CyberVolk-4331d2c1d7e3b285c951be6ab77984072044cb0085e71b448d6858c421826bc8": 189,
+            "BlackBasta-7883f01096db9bcf090c2317749b6873036c27ba92451b212b8645770e1f0b8a": 2790,
+            "Lynx-85699c7180ad77f2ede0b15862bb7b51ad9df0478ed394866ac7fa9362bf5683": 293,
+            "Akira-8a2d54e3230a4e7656ca760b512a879e0cacbe912a519a1be6916449bd6b5628": 688
+        },
+        "timestamp_validation": {
+            "non_null_timestamps": 333420,
+            "invalid_timestamps": 224587
+        }
+    },
+    {
+        "file": "dataset-imbalanced-10-fasttext.csv",
+        "source_archive": "dataset-imbalanced-10.zip",
+        "total_rows": 350604,
+        "total_columns": 50,
+        "columns": [
+            "@timestamp",
+            "event.code",
+            "event.type",
+            "log.level",
+            "event.category",
+            "event.action",
+            "rule.name",
+            "user.domain",
+            "user.name",
+            "process.executable",
+            "file.path",
+            "process.hash.md5",
+            "winlog.event_data.EventType",
+            "registry.path",
+            "winlog.event_data.Description",
+            "winlog.event_data.Signed",
+            "winlog.event_data.SignatureStatus",
+            "winlog.event_data.Signature",
+            "winlog.event_data.Product",
+            "file.pe.original_file_name",
+            "file.pe.file_version",
+            "winlog.event_data.Company",
+            "winlog.event_data.Type",
+            "winlog.event_data.TerminalSessionId",
+            "winlog.event_data.TargetUser",
+            "winlog.event_data.TargetProcessId",
+            "winlog.event_data.TargetProcessGUID",
+            "winlog.event_data.TargetImage",
+            "winlog.event_data.SourceUser",
+            "process.thread.id",
+            "source.port",
+            "source.ip",
+            "destination.port",
+            "destination.ip",
+            "winlog.event_data.CallTrace",
+            "process.working_directory",
+            "file.name",
+            "winlog.event_data.ParentUser",
+            "process.parent.pid",
+            "process.parent.executable",
+            "winlog.event_data.LogonId",
+            "winlog.event_data.IntegrityLevel",
+            "winlog.event_data.GrantedAccess",
+            "sysmon.file.is_executable",
+            "sysmon.dns.status",
+            "dns.question.name",
+            "network.transport",
+            "network.direction",
+            "target-class-name",
+            "target-class"
+        ],
+        "column_profiles": {
+            "@timestamp": {
+                "dtype": "str",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 0,
+                "text_non_null_count": 350604,
+                "sample_values": [
+                    "02:04.0",
+                    "02:04.2",
+                    "02:31.3",
+                    "02:44.1",
+                    "02:45.9",
+                    "23:43.1",
+                    "58:23.7",
+                    "00:04.2",
+                    "40:47.2",
+                    "32:39.6",
+                    "53:14.8",
+                    "06:27.7"
+                ],
+                "unique_sample_values": 12
+            },
+            "event.code": {
+                "dtype": "int64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "13",
+                    "11",
+                    "7",
+                    "2"
+                ],
+                "unique_sample_values": 4
+            },
+            "event.type": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.012278716",
+                    "0.003372194"
+                ],
+                "unique_sample_values": 2
+            },
+            "log.level": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.014272474"
+                ],
+                "unique_sample_values": 1
+            },
+            "event.category": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.001814245",
+                    "-0.00588893",
+                    "-0.011220767"
+                ],
+                "unique_sample_values": 3
+            },
+            "event.action": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.001895565",
+                    "-0.002115642",
+                    "-0.002266863",
+                    "-0.001921051"
+                ],
+                "unique_sample_values": 4
+            },
+            "rule.name": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.002301895",
+                    "-0.006641395",
+                    "-0.007273961",
+                    "-0.003562249"
+                ],
+                "unique_sample_values": 5
+            },
+            "user.domain": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.003159695",
+                    "-0.006687641"
+                ],
+                "unique_sample_values": 2
+            },
+            "user.name": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.009912523",
+                    "0.003646551",
+                    "-4.01e-06"
+                ],
+                "unique_sample_values": 3
+            },
+            "process.executable": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.004039187",
+                    "-0.008847906",
+                    "-0.001865349",
+                    "-0.010526532",
+                    "-0.006628543",
+                    "-0.004700635",
+                    "-0.002314263",
+                    "-0.007018406",
+                    "-0.002988"
+                ],
+                "unique_sample_values": 9
+            },
+            "file.path": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.004690513",
+                    "-0.000629215",
+                    "-0.000146996",
+                    "-0.000130437",
+                    "0.002767949",
+                    "0.003951833",
+                    "0.000867704",
+                    "0.000543661",
+                    "0.002637859",
+                    "-0.003180696"
+                ],
+                "unique_sample_values": 11
+            },
+            "process.hash.md5": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.EventType": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.012675612",
+                    "0.0"
+                ],
+                "unique_sample_values": 2
+            },
+            "registry.path": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "-0.003959746",
+                    "0.00094973",
+                    "0.001796118",
+                    "0.001830889",
+                    "0.0"
+                ],
+                "unique_sample_values": 5
+            },
+            "winlog.event_data.Description": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.004592057",
+                    "0.008630047"
+                ],
+                "unique_sample_values": 3
+            },
+            "winlog.event_data.Signed": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.030734309"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.SignatureStatus": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.007844886"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.Signature": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.00438956"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.Product": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.001517663"
+                ],
+                "unique_sample_values": 2
+            },
+            "file.pe.original_file_name": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.004616277",
+                    "0.002617976"
+                ],
+                "unique_sample_values": 3
+            },
+            "file.pe.file_version": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.014252463",
+                    "-0.013986457"
+                ],
+                "unique_sample_values": 3
+            },
+            "winlog.event_data.Company": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0.010428692"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.Type": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.TerminalSessionId": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.TargetUser": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.TargetProcessId": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.TargetProcessGUID": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.TargetImage": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.SourceUser": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "process.thread.id": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "source.port": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0"
+                ],
+                "unique_sample_values": 2
+            },
+            "source.ip": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0"
+                ],
+                "unique_sample_values": 2
+            },
+            "destination.port": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0"
+                ],
+                "unique_sample_values": 2
+            },
+            "destination.ip": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0"
+                ],
+                "unique_sample_values": 2
+            },
+            "winlog.event_data.CallTrace": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "process.working_directory": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "file.name": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "-0.00526137",
+                    "0.004616277",
+                    "-0.01439639",
+                    "-0.01414801",
+                    "0.003890127",
+                    "0.00923928",
+                    "0.006261195",
+                    "0.005328",
+                    "0.002617976",
+                    "-0.014350422"
+                ],
+                "unique_sample_values": 11
+            },
+            "winlog.event_data.ParentUser": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "process.parent.pid": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "process.parent.executable": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.LogonId": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.IntegrityLevel": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "winlog.event_data.GrantedAccess": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "sysmon.file.is_executable": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "sysmon.dns.status": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "dns.question.name": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0"
+                ],
+                "unique_sample_values": 1
+            },
+            "network.transport": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0"
+                ],
+                "unique_sample_values": 2
+            },
+            "network.direction": {
+                "dtype": "float64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0.0",
+                    "0"
+                ],
+                "unique_sample_values": 2
+            },
+            "target-class-name": {
+                "dtype": "str",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 0,
+                "text_non_null_count": 350604,
+                "sample_values": [
+                    "goodware"
+                ],
+                "unique_sample_values": 1
+            },
+            "target-class": {
+                "dtype": "int64",
+                "non_null_count": 350604,
+                "null_count": 0,
+                "whitespace_only_count": 0,
+                "numeric_non_null_count": 350604,
+                "text_non_null_count": 0,
+                "sample_values": [
+                    "0"
+                ],
+                "unique_sample_values": 1
+            }
+        },
+        "target_class_distribution": {
+            "0": 318204,
+            "1": 32400
+        },
+        "target_class_name_distribution": {
+            "goodware": 318204,
+            "Akira-566ef5484da0a93c87dd0cb0a950a7cff4ab013175289cd5fccf9dd7ea430739": 3866,
+            "CyberVolk-48630e76e438952a2030f1db408993e088839a801243b5d42e559afda4189f33": 2886,
+            "BlackBasta-7883f01096db9bcf090c2317749b6873036c27ba92451b212b8645770e1f0b8a": 2790,
+            "Lynx-d5ca3e0e25d768769e4afda209aca1f563768dae79571a38e3070428f8adf031": 2457,
+            "Medusa-8e797fff8fae9afb216b81ae341aac9f05f419061075b0f6ce4c0c7a67f458a4": 1370,
+            "Akira-1ec34305e593c27bb95d538d45b6a17433e71fa1c1877ce78bf2dbda6839f218": 1083,
+            "LockBit-3c4fb5a1a8cdc44675df9d61c55a83b6f017a84cb01b06053b8f3953f9794d90": 703,
+            "Lynx-b378b7ef0f906358eec595777a50f9bb5cc7bb6635e0f031d65b818a26bdc4ee": 373,
+            "LockBit-5f227a96e12db3cb3d4f39028e7ee99526e7704301e25bb77fedf478a99f2739": 265,
+            "Meow-222e2b91f5becea8c7c05883e4a58796a1f68628fbb0852b533fed08d8e9b853": 4474,
+            "BlackBasta-723d1cf3d74fb3ce95a77ed9dff257a78c8af8e67a82963230dd073781074224": 554,
+            "BlackBasta-9bbe6414ce22cb5e19f294004cb5cdbc883479d99629ddcdb5b70e9806306e42": 1428,
+            "CyberVolk-e26db13a9660555448acb7591f382b480b0252d19e3ad6c6678ba5e1f03d6458": 604,
+            "LockBit-315d043b99f988ce9d9f69d7225292eb44623a97c1a029933b62ede699fa9f13": 2596,
+            "Medusa-b2493a580153291b69ca23190d00a00b1220cd0aadf469b3974fdaa726516649": 1419,
+            "Medusa-ba87d97a4c7dec4e2eef997190f5f875c8564395bf3c95bd95055f447c495387": 1139,
+            "BlackBasta-882019d1024778e13841db975d5e60aaae1482fcf86ba669e819a68ce980d7d3": 2196,
+            "Akira-4102ee321317c71841798078072a6c13b6a4890bbee7aa9c31f6ac7d0d4afaef": 1658,
+            "Lynx-85699c7180ad77f2ede0b15862bb7b51ad9df0478ed394866ac7fa9362bf5683": 293,
+            "LockBit-438f5a1fb09af237ae99326f03cf8af16d8c7f03d5a787948aea4f98d6b594cd": 246
+        },
+        "timestamp_validation": {
+            "non_null_timestamps": 350604,
+            "invalid_timestamps": 233161
+        }
+    }
+]

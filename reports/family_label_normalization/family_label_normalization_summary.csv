@@ -1,0 +1,8 @@
+﻿dataset,total_rows,unique_feature_signatures,binary_conflict_groups,actual_family_conflict_groups,same_family_different_ids_groups,binary_conflict_rows,actual_family_conflict_rows,same_family_different_ids_rows,binary_conflict_percentage,actual_family_conflict_percentage,same_family_different_ids_percentage,data_modified
+drift-engineered,484753,26787,1486,1614,0,138439,39024,0,28.5587,8.0503,0.0,False
+drift-fasttext,484753,470383,0,0,0,0,0,0,0.0,0.0,0.0,False
+drift-all,484753,470747,0,0,0,0,0,0,0.0,0.0,0.0,False
+imbalanced-5-engineered,333420,38057,1008,386,92,40478,1903,674,12.1402,0.5708,0.2021,False
+imbalanced-5-fasttext,333420,313621,1,1,0,2,2,0,0.0006,0.0006,0.0,False
+imbalanced-10-engineered,350604,39202,2759,782,119,57012,5299,1971,16.2611,1.5114,0.5622,False
+imbalanced-10-fasttext,350604,330686,6,4,0,24,8,0,0.0068,0.0023,0.0,False

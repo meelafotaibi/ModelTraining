@@ -1,0 +1,92 @@
+{
+    "purpose": "Identify all distinct binary and family labels within repeated feature-signature groups.",
+    "method": {
+        "signature_method": "64-bit pandas hash of feature columns.",
+        "labels_excluded_from_signature": true,
+        "original_data_modified": false,
+        "export_limit_per_dataset": {
+            "binary_conflict_groups": 100,
+            "family_only_conflict_groups": 100
+        }
+    },
+    "datasets": [
+        {
+            "dataset": "drift-engineered",
+            "total_rows": 484753,
+            "feature_count": 21,
+            "unique_signatures": 26787,
+            "repeated_groups": 15269,
+            "repeated_rows": 457966,
+            "binary_conflict_groups": 1486,
+            "family_only_conflict_groups": 1614,
+            "all_conflict_groups": 3100
+        },
+        {
+            "dataset": "drift-fasttext",
+            "total_rows": 484753,
+            "feature_count": 48,
+            "unique_signatures": 470383,
+            "repeated_groups": 10561,
+            "repeated_rows": 14370,
+            "binary_conflict_groups": 0,
+            "family_only_conflict_groups": 0,
+            "all_conflict_groups": 0
+        },
+        {
+            "dataset": "drift-all",
+            "total_rows": 484753,
+            "feature_count": 69,
+            "unique_signatures": 470747,
+            "repeated_groups": 10349,
+            "repeated_rows": 14006,
+            "binary_conflict_groups": 0,
+            "family_only_conflict_groups": 0,
+            "all_conflict_groups": 0
+        },
+        {
+            "dataset": "imbalanced-5-engineered",
+            "total_rows": 333420,
+            "feature_count": 21,
+            "unique_signatures": 38057,
+            "repeated_groups": 18203,
+            "repeated_rows": 295363,
+            "binary_conflict_groups": 1008,
+            "family_only_conflict_groups": 478,
+            "all_conflict_groups": 1486
+        },
+        {
+            "dataset": "imbalanced-5-fasttext",
+            "total_rows": 333420,
+            "feature_count": 48,
+            "unique_signatures": 313621,
+            "repeated_groups": 12384,
+            "repeated_rows": 19799,
+            "binary_conflict_groups": 1,
+            "family_only_conflict_groups": 1,
+            "all_conflict_groups": 2
+        },
+        {
+            "dataset": "imbalanced-10-engineered",
+            "total_rows": 350604,
+            "feature_count": 21,
+            "unique_signatures": 39202,
+            "repeated_groups": 19710,
+            "repeated_rows": 311402,
+            "binary_conflict_groups": 2759,
+            "family_only_conflict_groups": 901,
+            "all_conflict_groups": 3660
+        },
+        {
+            "dataset": "imbalanced-10-fasttext",
+            "total_rows": 350604,
+            "feature_count": 48,
+            "unique_signatures": 330686,
+            "repeated_groups": 12530,
+            "repeated_rows": 19918,
+            "binary_conflict_groups": 6,
+            "family_only_conflict_groups": 4,
+            "all_conflict_groups": 10
+        }
+    ],
+    "exported_detail_records": 3307
+}

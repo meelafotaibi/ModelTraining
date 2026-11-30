@@ -1,0 +1,8 @@
+﻿dataset,rows,columns,exact_duplicate_rows,feature_duplicate_rows,conflicting_label_rows,total_null_values,total_whitespace_values,total_non_finite_values,constant_columns
+dataset-drift-engineered.csv,484753,23,448979,457966,135145,0,0,0,0
+dataset-drift-fasttext.csv,484753,50,14370,14370,0,0,0,0,0
+dataset-drift-all.csv,484753,71,14006,14006,0,0,0,0,0
+dataset-imbalanced-5-engineered.csv,333420,23,292051,295363,12024,0,0,0,0
+dataset-imbalanced-5-fasttext.csv,333420,50,19797,19799,2,0,0,0,0
+dataset-imbalanced-10-engineered.csv,350604,23,303527,311402,31909,0,0,0,0
+dataset-imbalanced-10-fasttext.csv,350604,50,19908,19918,16,0,0,0,0

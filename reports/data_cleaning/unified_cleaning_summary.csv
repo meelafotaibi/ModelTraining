@@ -1,0 +1,6 @@
+﻿dataset,rows,columns,numeric_non_label_columns,goodware_rows,ransomware_rows,validation_passed,value_verification_passed
+drift-engineered,484753,23,21,250011,234742,True,True
+drift-fasttext,484753,50,47,250011,234742,True,True
+drift-all,484753,71,68,250011,234742,True,True
+imbalanced-5-fasttext,333420,50,47,318204,15216,True,True
+imbalanced-10-fasttext,350604,50,47,318204,32400,True,True

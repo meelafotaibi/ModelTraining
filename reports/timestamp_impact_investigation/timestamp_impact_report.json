@@ -1,0 +1,62 @@
+{
+    "analysis": "Timestamp Impact Investigation",
+    "purpose": "Measure how excluding @timestamp changes the number of distinct FastText signatures associated with each engineered feature signature.",
+    "method": {
+        "pairing": "Sequential row-order pairing",
+        "comparison_1": "FastText signatures including timestamp",
+        "comparison_2": "FastText signatures excluding timestamp",
+        "hash": "Pandas 64-bit row hashes",
+        "source_modified": false
+    },
+    "results": [
+        {
+            "dataset": "drift",
+            "rows_compared": 484753,
+            "binary_label_mismatches": 0,
+            "family_label_mismatches": 0,
+            "label_alignment": "MATCHED",
+            "engineered_signature_groups": 26787,
+            "groups_with_one_fasttext_signature_including_timestamp": 11562,
+            "groups_with_multiple_fasttext_signatures_including_timestamp": 15225,
+            "groups_with_one_fasttext_signature_excluding_timestamp": 14015,
+            "groups_with_multiple_fasttext_signatures_excluding_timestamp": 12772,
+            "groups_with_timestamp_only_variation": 2453,
+            "maximum_fasttext_variants_including_timestamp": 24643,
+            "maximum_fasttext_variants_excluding_timestamp": 4203,
+            "data_modified": false
+        },
+        {
+            "dataset": "imbalanced-5",
+            "rows_compared": 333420,
+            "binary_label_mismatches": 0,
+            "family_label_mismatches": 0,
+            "label_alignment": "MATCHED",
+            "engineered_signature_groups": 38057,
+            "groups_with_one_fasttext_signature_including_timestamp": 19952,
+            "groups_with_multiple_fasttext_signatures_including_timestamp": 18105,
+            "groups_with_one_fasttext_signature_excluding_timestamp": 21116,
+            "groups_with_multiple_fasttext_signatures_excluding_timestamp": 16941,
+            "groups_with_timestamp_only_variation": 1164,
+            "maximum_fasttext_variants_including_timestamp": 6478,
+            "maximum_fasttext_variants_excluding_timestamp": 5875,
+            "data_modified": false
+        },
+        {
+            "dataset": "imbalanced-10",
+            "rows_compared": 350604,
+            "binary_label_mismatches": 0,
+            "family_label_mismatches": 0,
+            "label_alignment": "MATCHED",
+            "engineered_signature_groups": 39202,
+            "groups_with_one_fasttext_signature_including_timestamp": 19589,
+            "groups_with_multiple_fasttext_signatures_including_timestamp": 19613,
+            "groups_with_one_fasttext_signature_excluding_timestamp": 20959,
+            "groups_with_multiple_fasttext_signatures_excluding_timestamp": 18243,
+            "groups_with_timestamp_only_variation": 1370,
+            "maximum_fasttext_variants_including_timestamp": 6478,
+            "maximum_fasttext_variants_excluding_timestamp": 5875,
+            "data_modified": false
+        }
+    ],
+    "failures": []
+}

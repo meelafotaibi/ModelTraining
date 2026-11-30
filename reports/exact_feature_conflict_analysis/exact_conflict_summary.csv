@@ -1,0 +1,4 @@
+﻿dataset,total_rows,feature_count,unique_exact_feature_groups,repeated_groups,repeated_rows,binary_conflict_groups,family_only_conflict_groups,all_conflict_groups
+drift-engineered,484753,21,26787,15269,457966,1486,1614,3100
+imbalanced-5-engineered,333420,21,38057,18203,295363,1008,478,1486
+imbalanced-10-engineered,350604,21,39202,19710,311402,2759,901,3660

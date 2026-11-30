@@ -1,0 +1,43 @@
+{
+    "purpose": "Exact comparison of all engineered feature values inside repeated feature groups.",
+    "method": "Canonical JSON serialization of every feature value. Full serialized feature vectors are used as SQLite keys; no 64-bit hash is used for grouping.",
+    "original_data_modified": false,
+    "max_binary_groups_per_dataset": 100,
+    "max_family_groups_per_dataset": 100,
+    "datasets": [
+        {
+            "dataset": "drift-engineered",
+            "total_rows": 484753,
+            "feature_count": 21,
+            "unique_exact_feature_groups": 26787,
+            "repeated_groups": 15269,
+            "repeated_rows": 457966,
+            "binary_conflict_groups": 1486,
+            "family_only_conflict_groups": 1614,
+            "all_conflict_groups": 3100
+        },
+        {
+            "dataset": "imbalanced-5-engineered",
+            "total_rows": 333420,
+            "feature_count": 21,
+            "unique_exact_feature_groups": 38057,
+            "repeated_groups": 18203,
+            "repeated_rows": 295363,
+            "binary_conflict_groups": 1008,
+            "family_only_conflict_groups": 478,
+            "all_conflict_groups": 1486
+        },
+        {
+            "dataset": "imbalanced-10-engineered",
+            "total_rows": 350604,
+            "feature_count": 21,
+            "unique_exact_feature_groups": 39202,
+            "repeated_groups": 19710,
+            "repeated_rows": 311402,
+            "binary_conflict_groups": 2759,
+            "family_only_conflict_groups": 901,
+            "all_conflict_groups": 3660
+        }
+    ],
+    "exported_detail_records": 3297
+}

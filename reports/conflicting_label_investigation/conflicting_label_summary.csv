@@ -1,0 +1,8 @@
+﻿dataset,archive,csv_file,total_rows,feature_count,binary_label_column,family_label_column,unique_feature_signatures,repeated_feature_groups,repeated_rows,binary_conflict_groups,family_only_conflict_groups,all_conflict_groups
+drift-engineered,dataset-drift.zip,dataset-drift-engineered.csv,484753,21,target-class,target,26787,15269,457966,1486,1614,3100
+drift-fasttext,dataset-drift.zip,dataset-drift-fasttext.csv,484753,48,target-class,target-class-name,470383,10561,14370,0,0,0
+drift-all,dataset-drift.zip,dataset-drift-all.csv,484753,69,target-class,target-class-name,470747,10349,14006,0,0,0
+imbalanced-5-engineered,dataset-imbalanced-5.zip,dataset-imbalanced-5-engineered.csv,333420,21,target-class,target-class-name,38057,18203,295363,1008,478,1486
+imbalanced-5-fasttext,dataset-imbalanced-5.zip,dataset-imbalanced-5-fasttext.csv,333420,48,target-class,target-class-name,313621,12384,19799,1,1,2
+imbalanced-10-engineered,dataset-imbalanced-10.zip,dataset-imbalanced-10-engineered.csv,350604,21,target-class,target-class-name,39202,19710,311402,2759,901,3660
+imbalanced-10-fasttext,dataset-imbalanced-10.zip,dataset-imbalanced-10-fasttext.csv,350604,48,target-class,target-class-name,330686,12530,19918,6,4,10
